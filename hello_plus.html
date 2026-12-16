@@ -1,0 +1,2886 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اختبارات المستوى الرفيع Hello Plus: Beyond Words | المدارس الرسمية المتميزة لغات</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-dark: #172554;
+      --primary-light: #eff6ff;
+      --accent: #d97706;
+      --accent-soft: #fef3c7;
+      --emerald: #047857;
+      --emerald-soft: #ecfdf5;
+      --rose: #be123c;
+      --rose-soft: #fff1f2;
+      --purple: #6d28d9;
+      --purple-soft: #f5f3ff;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ltr {
+      direction: ltr;
+      text-align: left;
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    /* Official Header */
+    .gov-header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #1e40af 100%);
+      color: #ffffff;
+      border-bottom: 4px solid #f59e0b;
+      padding: 1.25rem 1rem;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.18);
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .header-flex {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand-area {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .emblem-box {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: rgba(245, 158, 11, 0.16);
+      border: 1.5px solid rgba(245, 158, 11, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .official-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .badge-gold {
+      background: #f59e0b;
+      color: #0f172a;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 0.15rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .badge-curriculum {
+      background: rgba(255, 255, 255, 0.14);
+      color: #e0f2fe;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.15rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .header-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .header-sub {
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      margin-top: 0.15rem;
+    }
+
+    /* Live Score Pill */
+    .live-scoreboard {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 0.55rem 1rem;
+      border-radius: 16px;
+    }
+
+    .score-item {
+      text-align: center;
+    }
+
+    .score-label {
+      font-size: 0.7rem;
+      color: #93c5fd;
+      display: block;
+    }
+
+    .score-val {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #fbbf24;
+    }
+
+    .score-val.white {
+      color: #ffffff;
+    }
+
+    .divider-v {
+      width: 1px;
+      height: 28px;
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Top Grade Switcher Tabs */
+    .grade-nav-bar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+
+    .grade-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.6rem;
+    }
+
+    @media (max-width: 720px) {
+      .grade-tabs {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .grade-tab {
+      border: 2px solid #e2e8f0;
+      background: #f8fafc;
+      color: #334155;
+      border-radius: 14px;
+      padding: 0.65rem 0.85rem;
+      cursor: pointer;
+      text-align: right;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .grade-tab:hover {
+      border-color: #93c5fd;
+      background: #eff6ff;
+    }
+
+    .grade-tab.active {
+      background: linear-gradient(135deg, #1e3a8a, #1d4ed8);
+      border-color: #1e3a8a;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(30, 58, 138, 0.25);
+    }
+
+    .grade-tab-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      display: block;
+    }
+
+    .grade-tab-sub {
+      font-size: 0.74rem;
+      opacity: 0.88;
+      display: block;
+    }
+
+    .grade-tab-count {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.08);
+      white-space: nowrap;
+    }
+
+    .grade-tab.active .grade-tab-count {
+      background: #f59e0b;
+      color: #0f172a;
+    }
+
+    /* Main Content Area */
+    main {
+      flex: 1;
+      padding: 1.25rem 1rem 2.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: var(--radius);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+
+    /* Student Control & Filter Sticky Bar */
+    .control-panel {
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.1rem;
+      position: sticky;
+      top: 0.5rem;
+      z-index: 30;
+      border: 1px solid #cbd5e1;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(6px);
+    }
+
+    .student-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .student-input-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .student-input-wrap label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #334155;
+      white-space: nowrap;
+    }
+
+    .student-input {
+      flex: 1;
+      padding: 0.48rem 0.85rem;
+      border-radius: 12px;
+      border: 1.5px solid #cbd5e1;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      outline: none;
+    }
+
+    .student-input:focus {
+      border-color: #2563eb;
+      background: #ffffff;
+    }
+
+    .action-mini-btns {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 12px;
+      padding: 0.5rem 0.9rem;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .btn-outline {
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+    }
+
+    .btn-outline:hover {
+      background: #e2e8f0;
+    }
+
+    .btn-emerald {
+      background: #059669;
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(5, 150, 105, 0.22);
+    }
+
+    .btn-emerald:hover {
+      background: #047857;
+    }
+
+    .btn-primary {
+      background: #1d4ed8;
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #1e40af;
+    }
+
+    .btn-amber {
+      background: #f59e0b;
+      color: #0f172a;
+    }
+
+    .btn-amber:hover {
+      background: #d97706;
+      color: #ffffff;
+    }
+
+    /* Progress Bar */
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #475569;
+      margin-bottom: 0.35rem;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 9px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 0.8rem;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #1d4ed8, #10b981);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    /* Section Filter Pills */
+    .filter-pills {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      overflow-x: auto;
+      padding-bottom: 0.2rem;
+    }
+
+    .pill {
+      padding: 0.38rem 0.78rem;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .pill:hover {
+      background: #e2e8f0;
+    }
+
+    .pill.active {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-color: #1e3a8a;
+    }
+
+    .pill.mistakes-pill {
+      background: #fff1f2;
+      color: #be123c;
+      border-color: #fecdd3;
+    }
+
+    .pill.mistakes-pill.active {
+      background: #be123c;
+      color: #ffffff;
+      border-color: #be123c;
+    }
+
+    /* Curriculum Banner */
+    .curriculum-banner {
+      background: linear-gradient(to left, #eff6ff, #f8fafc);
+      border: 1px solid #bfdbfe;
+      border-right: 5px solid #1d4ed8;
+      border-radius: 16px;
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 1.15rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .curriculum-banner h2 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #1e3a8a;
+    }
+
+    .curriculum-banner p {
+      font-size: 0.82rem;
+      color: #334155;
+    }
+
+    /* Question Cards */
+    .questions-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .q-card {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 1.25rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .q-card.answered-correct {
+      border-color: #6ee7b7;
+      background: #f0fdf4;
+    }
+
+    .q-card.answered-wrong {
+      border-color: #fda4af;
+      background: #fff1f2;
+    }
+
+    .q-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .q-meta-left {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .q-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: #1e3a8a;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .q-type-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 0.2rem 0.6rem;
+      border-radius: 8px;
+      background: #e0e7ff;
+      color: #3730a3;
+    }
+
+    .q-type-tag.rewrite {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .q-topic-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 8px;
+      background: #f1f5f9;
+      color: #475569;
+    }
+
+    .hint-btn {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fde68a;
+      border-radius: 10px;
+      padding: 0.28rem 0.65rem;
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .hint-btn:hover {
+      background: #fde68a;
+    }
+
+    .hint-box {
+      display: none;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      color: #78350f;
+      border-radius: 12px;
+      padding: 0.65rem 0.85rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    .hint-box.visible {
+      display: block;
+    }
+
+    .q-stem {
+      font-size: 1.03rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.9rem;
+      line-height: 1.55;
+      white-space: pre-line;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.6rem;
+    }
+
+    @media (max-width: 640px) {
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .opt-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding: 0.72rem 0.9rem;
+      border-radius: 13px;
+      border: 1.5px solid #cbd5e1;
+      background: #f8fafc;
+      color: #1e293b;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.16s ease;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      background: #eff6ff;
+      border-color: #60a5fa;
+      transform: translateY(-1px);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-left {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .opt-letter {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: #475569;
+      font-size: 0.78rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .opt-btn.correct {
+      background: #d1fae5;
+      border-color: #059669;
+      color: #064e3b;
+      font-weight: 700;
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: #059669;
+      border-color: #059669;
+      color: #ffffff;
+    }
+
+    .opt-btn.wrong {
+      background: #ffe4e6;
+      border-color: #e11d48;
+      color: #881337;
+      font-weight: 700;
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: #e11d48;
+      border-color: #e11d48;
+      color: #ffffff;
+    }
+
+    .opt-btn.dimmed {
+      opacity: 0.65;
+    }
+
+    /* Rationale / Explanation Box */
+    .rationale-box {
+      margin-top: 0.85rem;
+      padding: 0.85rem 1rem;
+      border-radius: 14px;
+      font-size: 0.85rem;
+      line-height: 1.6;
+    }
+
+    .rationale-box.is-right {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: #064e3b;
+    }
+
+    .rationale-box.is-wrong {
+      background: #fff1f2;
+      border: 1px solid #fecdd3;
+      color: #881337;
+    }
+
+    .rationale-title {
+      font-weight: 800;
+      margin-bottom: 0.25rem;
+      display: block;
+    }
+
+    .rationale-rule {
+      color: #1e293b;
+      font-weight: 500;
+    }
+
+    /* Bottom Action Card */
+    .bottom-cta {
+      margin-top: 1.5rem;
+      padding: 1.5rem;
+      text-align: center;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 20px;
+    }
+
+    /* Certificate Modal / View */
+    .certificate-section {
+      display: none;
+      margin-top: 1rem;
+    }
+
+    .certificate-section.active {
+      display: block;
+    }
+
+    .cert-frame {
+      background: #ffffff;
+      border: 4px double #d97706;
+      border-radius: 24px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+      position: relative;
+    }
+
+    .cert-ribbon {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #f59e0b;
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 0.3rem 1rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    .cert-student {
+      font-size: 1.75rem;
+      font-weight: 900;
+      color: #1e3a8a;
+      margin: 0.35rem 0;
+    }
+
+    .cert-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      max-width: 560px;
+      margin: 1.25rem auto;
+    }
+
+    @media (max-width: 540px) {
+      .cert-metrics {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .metric-box {
+      padding: 0.85rem;
+      border-radius: 16px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+    }
+
+    .metric-box .m-val {
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: #0f172a;
+      display: block;
+    }
+
+    .metric-box .m-lbl {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #475569;
+    }
+
+    .breakdown-card {
+      max-width: 620px;
+      margin: 1.25rem auto;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 1rem;
+      text-align: right;
+    }
+
+    .breakdown-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 0.75rem;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      margin-top: 0.45rem;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.1rem;
+      font-size: 0.78rem;
+      color: #64748b;
+      background: #ffffff;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .cert-frame {
+        box-shadow: none;
+        border: 3px solid #b45309;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Official Header -->
+  <header class="gov-header no-print">
+    <div class="container header-flex">
+      <div class="brand-area">
+        <div class="emblem-box" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div>
+          <div class="official-badges">
+            <span class="badge-gold">جمهورية مصر العربية • المدارس الرسمية المتميزة لغات</span>
+            <span class="badge-curriculum">منهج المستوى الرفيع: Hello Plus: Beyond Words</span>
+          </div>
+          <h1 class="header-title">الاختبارات التجريبية الشاملة للمرحلة الإعدادية</h1>
+          <p class="header-sub">الأزمنة الـ 12 كاملة • قاعدة IF الحالة الثالثة (Choose &amp; Rewrite) • المباشر وغير المباشر • أقسام الكلام</p>
+        </div>
+      </div>
+
+      <div class="live-scoreboard" aria-live="polite">
+        <div class="score-item">
+          <span class="score-label">الدرجة الحالية</span>
+          <span class="score-val"><span id="live-score">0</span> / 50</span>
+        </div>
+        <div class="divider-v"></div>
+        <div class="score-item">
+          <span class="score-label">الأسئلة المُجابة</span>
+          <span class="score-val white"><span id="live-answered">0</span> / 50</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Grade Switcher Tabs -->
+  <nav class="grade-nav-bar no-print" aria-label="اختيار الصف الدراسي">
+    <div class="container grade-tabs">
+      <button type="button" class="grade-tab active" data-grade="prep1">
+        <div>
+          <span class="grade-tab-title">📘 الصف الأول الإعدادي</span>
+          <span class="grade-tab-sub">Hello Plus: Beyond Words 1 (المتميزة لغات)</span>
+        </div>
+        <span class="grade-tab-count">50 سؤالاً</span>
+      </button>
+
+      <button type="button" class="grade-tab" data-grade="prep2">
+        <div>
+          <span class="grade-tab-title">📗 الصف الثاني الإعدادي</span>
+          <span class="grade-tab-sub">Hello Plus: Beyond Words 2 (المتميزة لغات)</span>
+        </div>
+        <span class="grade-tab-count">50 سؤالاً</span>
+      </button>
+
+      <button type="button" class="grade-tab" data-grade="prep3">
+        <div>
+          <span class="grade-tab-title">🎓 الصف الثالث الإعدادي (الشهادة)</span>
+          <span class="grade-tab-sub">Hello Plus: Beyond Words 3 (المتميزة لغات)</span>
+        </div>
+        <span class="grade-tab-count">50 سؤالاً</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Workspace -->
+  <main class="container">
+
+    <!-- Active Exam View -->
+    <div id="exam-workspace">
+
+      <!-- Sticky Student & Filter Controls -->
+      <section class="card control-panel no-print">
+        <div class="student-row">
+          <div class="student-input-wrap">
+            <label for="student-name">اسم الطالب/ة:</label>
+            <input type="text" id="student-name" class="student-input" placeholder="اكتب اسمك الثلاثي ليظهر في الشهادة..." />
+          </div>
+          <div class="action-mini-btns">
+            <button type="button" id="btn-finish-top" class="btn btn-emerald">🏆 النتيجة والشهادة</button>
+            <button type="button" id="btn-reset-top" class="btn btn-outline">↻ إعادة النموذج</button>
+          </div>
+        </div>
+
+        <div class="progress-meta">
+          <span id="current-model-label">النموذج الحالي: الصف الأول الإعدادي (Hello Plus 1)</span>
+          <span>نسبة الإنجاز: <strong id="progress-pct">0%</strong></span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <div class="filter-pills" id="filter-bar">
+          <button type="button" class="pill active" data-filter="all">الكل (50)</button>
+          <button type="button" class="pill" data-filter="tenses">الأزمنة الـ 12 (18)</button>
+          <button type="button" class="pill" data-filter="conditionals">قاعدة IF والحالة الثالثة (14)</button>
+          <button type="button" class="pill" data-filter="speech">المباشر وغير المباشر (10)</button>
+          <button type="button" class="pill" data-filter="pos">أقسام الكلام (8)</button>
+          <button type="button" class="pill mistakes-pill" id="pill-mistakes" data-filter="mistakes" style="display:none;">
+            مراجعة الأخطاء (<span id="mistake-counter">0</span>)
+          </button>
+        </div>
+      </section>
+
+      <!-- Curriculum Context Banner -->
+      <section class="curriculum-banner no-print" id="curriculum-banner">
+        <div>
+          <h2 id="banner-title">نموذج الصف الأول الإعدادي — المدارس الرسمية المتميزة لغات</h2>
+          <p id="banner-desc">يتضمن أسئلة الاختيار من متعدد وإعادة الصياغة (Rewrite) وفق منهج Hello Plus: Beyond Words 1 مع تركيز خاص على قاعدة IF الحالة الثالثة.</p>
+        </div>
+      </section>
+
+      <!-- Questions List -->
+      <section class="questions-stack" id="questions-container"></section>
+
+      <!-- Bottom Finish Card -->
+      <section class="bottom-cta no-print">
+        <h3 style="font-size:1.1rem; font-weight:800; color:#0f172a; margin-bottom:0.35rem;">
+          هل انتهيت من الإجابة على أسئلة النموذج؟
+        </h3>
+        <p style="font-size:0.86rem; color:#475569; margin-bottom:1rem;">
+          اضغط لعرض تقرير الدرجات التفصيلي لكل قاعدة وإصدار شهادة اجتياز الاختبار القابلة للطباعة.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.65rem;">
+          <button type="button" id="btn-finish-bottom" class="btn btn-emerald" style="padding:0.75rem 1.5rem; font-size:0.95rem;">
+            🏆 إصدار النتيجة وشهادة التقدير
+          </button>
+          <button type="button" id="btn-reset-bottom" class="btn btn-outline" style="padding:0.75rem 1.2rem; font-size:0.88rem;">
+            ↻ إعادة المحاولة
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- Certificate & Final Analytics View -->
+    <section id="certificate-view" class="certificate-section">
+      <div class="cert-frame">
+        <span class="cert-ribbon">المدارس الرسمية المتميزة لغات • منهج Hello Plus: Beyond Words</span>
+        <h2 style="font-size:1.3rem; font-weight:800; color:#334155;">شهادة تقدير واجتياز الاختبار التجريبي</h2>
+        <div class="cert-student" id="cert-name">طالب متميز</div>
+        <p id="cert-grade-info" style="font-size:0.95rem; font-weight:700; color:#475569;">
+          الصف الأول الإعدادي • المستوى الرفيع في اللغة الإنجليزية
+        </p>
+        <p id="cert-rating" style="font-size:1.1rem; font-weight:900; color:#047857; margin-top:0.5rem;">
+          التقدير العام: ممتاز مع مرتبة الشرف
+        </p>
+
+        <div class="cert-metrics">
+          <div class="metric-box">
+            <span class="m-val" style="color:#1e3a8a;"><span id="cert-score">0</span> / 50</span>
+            <span class="m-lbl">الدرجة النهائية</span>
+          </div>
+          <div class="metric-box">
+            <span class="m-val" style="color:#047857;" id="cert-pct">0%</span>
+            <span class="m-lbl">النسبة المئوية</span>
+          </div>
+          <div class="metric-box">
+            <span class="m-val" style="color:#be123c;" id="cert-wrong">0</span>
+            <span class="m-lbl">إجابات تحتاج مراجعة</span>
+          </div>
+        </div>
+
+        <div class="breakdown-card">
+          <strong style="font-size:0.86rem; color:#0f172a;">تحليل مستوى الإتقان حسب فروع المنهج:</strong>
+          <div id="cert-breakdown"></div>
+        </div>
+
+        <div class="no-print" style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.65rem; margin-top:1.25rem;">
+          <button type="button" id="btn-cert-mistakes" class="btn btn-amber">🔍 مراجعة الأخطاء فقط</button>
+          <button type="button" id="btn-cert-back" class="btn btn-primary">📋 العودة للأسئلة</button>
+          <button type="button" onclick="window.print()" class="btn btn-emerald">🖨️ طباعة الشهادة / حفظ PDF</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="no-print">
+    بنك الاختبارات التفاعلي للمدارس الرسمية المتميزة لغات • منهج المستوى الرفيع Hello Plus: Beyond Words (الصفوف الأول والثاني والثالث الإعدادي) 🇪🇬
+  </footer>
+
+  <script>
+    // =========================================================================
+    // QUESTION BANK: 3 COMPLETE 50-QUESTION MODELS (PREP 1, PREP 2, PREP 3)
+    // Aligned with Egyptian Distinguished Official Language Schools (Hello Plus)
+    // =========================================================================
+
+    const EXAM_MODELS = {
+      // =======================================================================
+      // MODEL 1: PREP 1 — HELLO PLUS: BEYOND WORDS 1 (50 QUESTIONS)
+      // =======================================================================
+      prep1: {
+        title: "نموذج الصف الأول الإعدادي — المدارس الرسمية المتميزة لغات",
+        shortLabel: "الصف الأول الإعدادي (Hello Plus 1)",
+        desc: "أسئلة اختيار من متعدد وإعادة صياغة (Rewrite) مستوحاة من وحدات Hello Plus 1 (الطبيعة والابتكار، المدن الذكية، التراث المصري) مع تركيز مكثف على قاعدة IF الحالة الثالثة.",
+        questions: [
+          // --- 1. ALL 12 TENSES (18 Questions) ---
+          {
+            id: 1, topic: "tenses", kind: "MCQ",
+            topicLabel: "1. Present Simple • المضارع البسيط",
+            question: "Nature _______ engineers with brilliant ideas for designing eco-friendly buildings.",
+            options: ["inspire", "inspires", "is inspiring", "has inspired"],
+            answer: "inspires",
+            hint: "الفاعل مفرد غير معدود (Nature) والجملة تعبر عن حقيقة عامة.",
+            rationale: "نستخدم زمن المضارع البسيط (inspires) للتعبير عن الحقائق العامة، ونضيف -s لأن الفاعل (Nature) مفرد."
+          },
+          {
+            id: 2, topic: "tenses", kind: "MCQ",
+            topicLabel: "2. Present Continuous • المضارع المستمر",
+            question: "Look at the screen! The robot _______ how to sort plastic waste right now.",
+            options: ["demonstrates", "demonstrated", "is demonstrating", "has demonstrated"],
+            answer: "is demonstrating",
+            hint: "وجود Look! و right now يدل على حدث يقع لحظة الكلام.",
+            rationale: "نستخدم المضارع المستمر (is demonstrating) لوصف حدث يقع الآن وقت الكلام كما تدل كلمات (Look! / right now)."
+          },
+          {
+            id: 3, topic: "tenses", kind: "MCQ",
+            topicLabel: "3. Present Perfect • المضارع التام",
+            question: "Egypt _______ several solar power stations in Aswan since 2019.",
+            options: ["built", "builds", "has built", "was building"],
+            answer: "has built",
+            hint: "كلمة since متبوعة بسنة (2019) من علامات المضارع التام.",
+            rationale: "نستخدم المضارع التام (has built) مع since للتعبير عن إنجازات بدأت في الماضي وما زال أثرها مستمراً."
+          },
+          {
+            id: 4, topic: "tenses", kind: "MCQ",
+            topicLabel: "4. Present Perfect Continuous • المضارع التام المستمر",
+            question: "The prep-one students _______ on their 'Biomimicry' science poster for two hours.",
+            options: ["have been working", "worked", "are working", "had worked"],
+            answer: "have been working",
+            hint: "الحدث بدأ منذ ساعتين وما زال مستمراً حتى اللحظة.",
+            rationale: "نستخدم المضارع التام المستمر (have been working) للتأكيد على استمرارية العمل لمدة زمنية (for two hours) حتى الحاضر."
+          },
+          {
+            id: 5, topic: "tenses", kind: "MCQ",
+            topicLabel: "5. Past Simple • الماضي البسيط",
+            question: "Ancient Egyptians _______ papyrus reeds to make the world's first paper.",
+            options: ["use", "have used", "used", "were using"],
+            answer: "used",
+            hint: "الحدث وقع وانتهى في عصر المصريين القدماء.",
+            rationale: "نستخدم الماضي البسيط (used) للتعبير عن أحداث تاريخية انتهت في الماضي."
+          },
+          {
+            id: 6, topic: "tenses", kind: "MCQ",
+            topicLabel: "6. Past Continuous • الماضي المستمر",
+            question: "While the guide _______ the artifacts at the Grand Egyptian Museum, the power went out.",
+            options: ["explained", "was explaining", "explains", "has explained"],
+            answer: "was explaining",
+            hint: "بعد While يأتي حدث طويل كان مستمراً في الماضي وقطعه حدث قصير.",
+            rationale: "نستخدم الماضي المستمر (was explaining) بعد While للتعبير عن حدث كان مستمراً عندما قطعه حدث ماضٍ بسيط (went out)."
+          },
+          {
+            id: 7, topic: "tenses", kind: "MCQ",
+            topicLabel: "7. Past Perfect • الماضي التام",
+            question: "By the time our school bus arrived at the museum, the first tour _______.",
+            options: ["already starts", "has already started", "had already started", "was starting"],
+            answer: "had already started",
+            hint: "بداية الجولة تمت أولاً قبل وصول الحافلة في الماضي.",
+            rationale: "نستخدم الماضي التام (had already started) للتعبير عن الحدث الأقدم الذي تم قبل حدث الماضي البسيط (arrived)."
+          },
+          {
+            id: 8, topic: "tenses", kind: "MCQ",
+            topicLabel: "8. Past Perfect Continuous • الماضي التام المستمر",
+            question: "Dr. Nadia was tired because she _______ marine life in the Red Sea all morning.",
+            options: ["studied", "had been studying", "has been studying", "is studying"],
+            answer: "had been studying",
+            hint: "سبب التعب في الماضي (was tired) هو استمرار الدراسة طوال الصباح قبله.",
+            rationale: "نستخدم الماضي التام المستمر (had been studying) لبيان استمرار فعل في الماضي لفترة قبل نتيجة في الماضي."
+          },
+          {
+            id: 9, topic: "tenses", kind: "MCQ",
+            topicLabel: "9. Future Simple • المستقبل البسيط",
+            question: "I believe smart cities _______ clean energy to power all public transport.",
+            options: ["use", "will use", "used", "have used"],
+            answer: "will use",
+            hint: "الفعل believe يدل على التنبؤ المستقبلي.",
+            rationale: "نستخدم المستقبل البسيط (will use) للتنبؤات المستقبلية بعد أفعال مثل believe و think."
+          },
+          {
+            id: 10, topic: "tenses", kind: "MCQ",
+            topicLabel: "10. Future Continuous • المستقبل المستمر",
+            question: "This time next week, our class _______ in the National Robotics Competition.",
+            options: ["will compete", "will be competing", "competed", "competes"],
+            answer: "will be competing",
+            hint: "عبارة This time next week تحدد وقتاً في المستقبل سيكون الحدث جارياً فيه.",
+            rationale: "نستخدم المستقبل المستمر (will be competing) لوصف حدث سيكون مستمراً في وقت محدد مستقبلاً."
+          },
+          {
+            id: 11, topic: "tenses", kind: "MCQ",
+            topicLabel: "11. Future Perfect • المستقبل التام",
+            question: "By the end of this term, we _______ all six modules of Hello Plus.",
+            options: ["will complete", "will have completed", "completed", "complete"],
+            answer: "will have completed",
+            hint: "عبارة By the end of تدل على اكتمال الحدث قبل نهاية الفصل الدراسي.",
+            rationale: "نستخدم المستقبل التام (will have completed) للتعبير عن حدث سيكتمل قبل نقطة زمنية مستقبلية."
+          },
+          {
+            id: 12, topic: "tenses", kind: "MCQ",
+            topicLabel: "12. Future Perfect Continuous • المستقبل التام المستمر",
+            question: "By next October, Mr. Tarek _______ English at our language school for fifteen years.",
+            options: ["will teach", "will have been teaching", "taught", "teaches"],
+            answer: "will have been teaching",
+            hint: "يوجد نقطة زمنية مستقبلية (By next October) مع مدة استمرار (for fifteen years).",
+            rationale: "نستخدم المستقبل التام المستمر (will have been teaching) لقياس مدة استمرار الفعل حتى وقت محدد في المستقبل."
+          },
+          {
+            id: 13, topic: "tenses", kind: "Rewrite",
+            topicLabel: "Rewrite • الأزمنة (Present Perfect)",
+            question: "Choose the correct rewrite using (since):\n\"Laila started learning coding three years ago, and she still learns it.\"",
+            options: [
+              "Laila learned coding since three years.",
+              "Laila has learned coding since three years ago.",
+              "Laila is learning coding since three years.",
+              "Laila had learned coding since three years."
+            ],
+            answer: "Laila has learned coding since three years ago.",
+            hint: "عند التحويل إلى مضارع تام مع وجود ago نستخدم since ... ago.",
+            rationale: "التحويل الصحيح من الماضي البسيط المستمر حتى الآن إلى المضارع التام هو (has learned ... since three years ago)."
+          },
+          {
+            id: 14, topic: "tenses", kind: "Rewrite",
+            topicLabel: "Rewrite • الأزمنة (Past Perfect)",
+            question: "Choose the correct rewrite using (After):\n\"First, Omar saved his presentation. Then, he turned off the laptop.\"",
+            options: [
+              "After Omar saved his presentation, he had turned off the laptop.",
+              "After Omar had saved his presentation, he turned off the laptop.",
+              "After Omar was saving his presentation, he turned off the laptop.",
+              "After Omar has saved his presentation, he turned off the laptop."
+            ],
+            answer: "After Omar had saved his presentation, he turned off the laptop.",
+            hint: "بعد After يأتي الحدث الأول في الماضي التام (had + P.P.).",
+            rationale: "الحدث الأول (حفظ العرض) يوضع بعد After في الماضي التام (had saved)، والحدث الثاني في الماضي البسيط (turned off)."
+          },
+          {
+            id: 15, topic: "tenses", kind: "MCQ",
+            topicLabel: "Present Simple • جداول المواعيد",
+            question: "The express train to Luxor _______ Platform 4 at 7:15 p.m. tonight.",
+            options: ["leaves", "will leave", "is leaving", "left"],
+            answer: "leaves",
+            hint: "مواعيد القطارات والطائرات ثابتة فتُصاغ في المضارع البسيط.",
+            rationale: "نستخدم المضارع البسيط (leaves) للتعبير عن جداول المواعيد الرسمية الثابتة حتى لو دلت على المستقبل القريب."
+          },
+          {
+            id: 16, topic: "tenses", kind: "MCQ",
+            topicLabel: "Present Continuous • الترتيبات المستقبلية",
+            question: "We _______ the new planetarium tomorrow; our teacher has already confirmed the booking.",
+            options: ["visit", "are visiting", "visited", "have visited"],
+            answer: "are visiting",
+            hint: "تأكيد الحجز مسبقاً يدل على ترتيبات مستقبلية مكتملة.",
+            rationale: "نستخدم المضارع المستمر (are visiting) للتعبير عن الخطط والترتيبات المستقبلية المؤكدة."
+          },
+          {
+            id: 17, topic: "tenses", kind: "MCQ",
+            topicLabel: "Past Continuous • حدثان متوازيان",
+            question: "While the students were designing the model, the teacher _______ helpful feedback.",
+            options: ["gives", "was giving", "has given", "had given"],
+            answer: "was giving",
+            hint: "الحدثان استمرا في نفس الوقت دون أن يقطع أحدهما الآخر.",
+            rationale: "عندما يستمر حدثان في الماضي في آنٍ واحد مع While، يُصاغ كلاهما في الماضي المستمر (was giving)."
+          },
+          {
+            id: 18, topic: "tenses", kind: "MCQ",
+            topicLabel: "Future Perfect • المستقبل التام",
+            question: "By 2028, engineers _______ the new green corridor around the city.",
+            options: ["will finish", "will have finished", "finished", "are finishing"],
+            answer: "will have finished",
+            hint: "وجود By + عام مستقبلي يشير لاكتمال الحدث قبل ذلك العام.",
+            rationale: "نستخدم المستقبل التام (will have finished) للدلالة على إنجاز سيكتمل قبل حلول عام 2028."
+          },
+
+          // --- 2. CONDITIONALS WITH HEAVY FOCUS ON THIRD CONDITIONAL (14 Questions) ---
+          {
+            id: 19, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional • الحالة الثالثة لـ IF",
+            question: "If Jana had checked the weather forecast, she _______ an umbrella with her.",
+            options: ["will take", "would take", "would have taken", "took"],
+            answer: "would have taken",
+            hint: "فعل الشرط ماضي تام (had checked)، فما جواب الشرط في الحالة الثالثة؟",
+            rationale: "الحالة الثالثة لـ IF: إذا جاء بعد If ماضي تام (had + P.P.)، يكون جواب الشرط (would have + P.P. = would have taken)."
+          },
+          {
+            id: 20, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional • الحالة الثالثة لـ IF",
+            question: "They wouldn't have missed the opening ceremony if they _______ earlier.",
+            options: ["leave", "left", "had left", "have left"],
+            answer: "had left",
+            hint: "جواب الشرط (wouldn't have missed) يدل على الحالة الثالثة، فنحتاج بعد if إلى ماضٍ تام.",
+            rationale: "في الحالة الثالثة، عندما يبدأ الكلام بجواب الشرط (wouldn't have missed)، يأتي بعد if زمن الماضي التام (had left)."
+          },
+          {
+            id: 21, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Negative) • الحالة الثالثة المنفية",
+            question: "If the driver _______ so fast in the fog, the accident wouldn't have happened.",
+            options: ["didn't drive", "hadn't driven", "wouldn't drive", "hasn't driven"],
+            answer: "hadn't driven",
+            hint: "نحتاج إلى ماضٍ تام منفي (hadn't + P.P.) بعد If.",
+            rationale: "الحالة الثالثة المنفية: نستخدم الماضي التام المنفي (hadn't driven) بعد If للتعبير عن عكس ما حدث في الماضي."
+          },
+          {
+            id: 22, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Could/Might) • الحالة الثالثة",
+            question: "If Karim had practiced his speech more, he _______ first prize in the competition.",
+            options: ["could win", "could have won", "will win", "won"],
+            answer: "could have won",
+            hint: "في الحالة الثالثة يمكن استخدام could have + P.P. للتعبير عن القدرة أو الإمكانية في الماضي.",
+            rationale: "في جواب شرط الحالة الثالثة نستخدم (would / could / might + have + P.P.)، وهنا (could have won) هي الصيغة الصحيحة."
+          },
+          {
+            id: 23, topic: "conditionals", kind: "Rewrite",
+            topicLabel: "Rewrite • Third Conditional (If)",
+            question: "Choose the correct rewrite using (If):\n\"Salma didn't back up her files, so she lost her project.\"",
+            options: [
+              "If Salma backed up her files, she wouldn't lose her project.",
+              "If Salma had backed up her files, she wouldn't have lost her project.",
+              "If Salma hadn't backed up her files, she would have lost her project.",
+              "If Salma has backed up her files, she won't lose her project."
+            ],
+            answer: "If Salma had backed up her files, she wouldn't have lost her project.",
+            hint: "الجملة الأصلية في الماضي البسيط؛ عند التحويل للحالة الثالثة نعكس الإثبات والنفي ونستخدم الماضي التام.",
+            rationale: "عند إعادة الصياغة باستخدام If في الحالة الثالثة: نحول السبب المنفي (didn't back up) إلى ماضٍ تام مثبت (had backed up)، والنتيجة المثبتة (lost) إلى (wouldn't have lost)."
+          },
+          {
+            id: 24, topic: "conditionals", kind: "Rewrite",
+            topicLabel: "Rewrite • Third Conditional (If)",
+            question: "Choose the correct rewrite using (If):\n\"We won the science fair because our team worked together.\"",
+            options: [
+              "If our team hadn't worked together, we wouldn't have won the science fair.",
+              "If our team had worked together, we would have won the science fair.",
+              "If our team didn't work together, we wouldn't win the science fair.",
+              "If our team works together, we will win the science fair."
+            ],
+            answer: "If our team hadn't worked together, we wouldn't have won the science fair.",
+            hint: "الجملة الأصلية مثبتة في الماضي (won / worked)، لذا نعكس المعنى في الحالة الثالثة.",
+            rationale: "للحفاظ على المعنى الصحيح: لو لم يعمل الفريق معاً (hadn't worked)، لما فاز بالمعرض (wouldn't have won)."
+          },
+          {
+            id: 25, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Inversion with Had) • صيغة Had المقلوبة",
+            question: "_______ the instructions carefully, Youssef wouldn't have broken the microscope.",
+            options: ["If he reads", "Had he read", "Were he to read", "Has he read"],
+            answer: "Had he read",
+            hint: "يمكن حذف If في الحالة الثالثة والبدء بـ Had + الفاعل + التصريف الثالث.",
+            rationale: "في الأسلوب المتقدم لـ Hello Plus، تحل (Had + الفاعل + P.P. = Had he read) محل (If he had read)."
+          },
+          {
+            id: 26, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Unless) • استخدام Unless في الحالة الثالثة",
+            question: "Unless the firefighters _______ quickly, the fire would have destroyed the warehouse.",
+            options: ["arrived", "had arrived", "arrive", "would arrive"],
+            answer: "had arrived",
+            hint: "كلمة Unless تساوي (If ... not) ويأتي بعدها في الحالة الثالثة ماضٍ تام مثبت.",
+            rationale: "مع Unless في الحالة الثالثة نستخدم الماضي التام (had arrived) لأن النفي متضمن في معنى Unless."
+          },
+          {
+            id: 27, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Question) • السؤال في الحالة الثالثة",
+            question: "What _______ if you had found a wallet full of money on the train yesterday?",
+            options: ["will you do", "would you do", "would you have done", "did you do"],
+            answer: "would you have done",
+            hint: "فعل الشرط ماضٍ تام (had found)، فنحتاج لصيغة السؤال في الحالة الثالثة.",
+            rationale: "صيغة السؤال في جواب شرط الحالة الثالثة هي (What + would + الفاعل + have + P.P. = would you have done)."
+          },
+          {
+            id: 28, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Zero Conditional • الحالة الصفرية (حقائق علمية)",
+            question: "If plants _______ enough sunlight, they cannot make their own food.",
+            options: ["don't get", "didn't get", "won't get", "hadn't got"],
+            answer: "don't get",
+            hint: "عدم قدرة النبات على صنع الغذاء بدون ضوء الشمس حقيقة علمية ثابتة.",
+            rationale: "الحالة الصفرية (Zero Conditional) تعبر عن الحقائق العلمية باستخدام المضارع البسيط (don't get) في جملة الشرط."
+          },
+          {
+            id: 29, topic: "conditionals", kind: "MCQ",
+            topicLabel: "First Conditional • الحالة الأولى لـ IF",
+            question: "If we recycle more paper and plastic, we _______ pollution in our cities.",
+            options: ["reduce", "will reduce", "would reduce", "would have reduced"],
+            answer: "will reduce",
+            hint: "فعل الشرط مضارع بسيط (recycle) والنتيجة محتملة في المستقبل.",
+            rationale: "الحالة الأولى (First Conditional): مضارع بسيط بعد If يقابله (will + المصدر = will reduce)."
+          },
+          {
+            id: 30, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Second Conditional • الحالة الثانية لـ IF",
+            question: "If I _______ an inventor, I would design a machine that cleans the oceans.",
+            options: ["am", "were", "had been", "will be"],
+            answer: "were",
+            hint: "موقف تخيلي في الحاضر؛ نستخدم were مع جميع الضمائر في الحالة الثانية.",
+            rationale: "الحالة الثانية (Second Conditional) للتخيل في الحاضر: نستخدم (were) بعد If مع (would + المصدر)."
+          },
+          {
+            id: 31, topic: "conditionals", kind: "Rewrite",
+            topicLabel: "Rewrite • Third Conditional (Had)",
+            question: "Choose the correct rewrite starting with (Had):\n\"If Maya had woken up on time, she would have caught the school bus.\"",
+            options: [
+              "Had Maya woke up on time, she would have caught the school bus.",
+              "Had Maya woken up on time, she would have caught the school bus.",
+              "Had Maya woken up on time, she would catch the school bus.",
+              "Had woken up Maya on time, she would have caught the school bus."
+            ],
+            answer: "Had Maya woken up on time, she would have caught the school bus.",
+            hint: "التركيب المقلوب الصحيح هو: Had + الفاعل + التصريف الثالث (woken).",
+            rationale: "عند حذف If والبدء بـ Had نضع الفاعل ثم التصريف الثالث (Had Maya woken up)، ويبقى جواب الشرط كما هو (would have caught)."
+          },
+          {
+            id: 32, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional • الحالة الثالثة لـ IF",
+            question: "If the ancient builders _______ geometry so well, the pyramids wouldn't have lasted for millennia.",
+            options: ["didn't understand", "hadn't understood", "wouldn't understand", "haven't understood"],
+            answer: "hadn't understood",
+            hint: "جواب الشرط (wouldn't have lasted) يشير إلى الحالة الثالثة في الماضي.",
+            rationale: "نستخدم الماضي التام المنفي (hadn't understood) بعد If في الحالة الثالثة للتعبير عن افتراض عكس الواقع التاريخي."
+          },
+
+          // --- 3. DIRECT & INDIRECT SPEECH (10 Questions) ---
+          {
+            id: 33, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Statement • الجملة الخبرية غير المباشرة",
+            question: "Direct: Adam said, \"I am designing a solar car for the exhibition.\"\nIndirect: Adam said that he _______ a solar car for the exhibition.",
+            options: ["is designing", "was designing", "designs", "has designed"],
+            answer: "was designing",
+            hint: "فعل القول ماضٍ (said)، فيتحول المضارع المستمر إلى ماضٍ مستمر.",
+            rationale: "عند التحويل لغير المباشر مع فعل قول ماضٍ (said)، يتحول المضارع المستمر (am designing) إلى ماضٍ مستمر (was designing)."
+          },
+          {
+            id: 34, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Statement (Time Shift) • تحويل ظروف الزمان",
+            question: "Direct: Nour said, \"We visited the Nubian Museum yesterday.\"\nIndirect: Nour said that they had visited the Nubian Museum _______.",
+            options: ["yesterday", "the day before", "tomorrow", "the next day"],
+            answer: "the day before",
+            hint: "كلمة yesterday تتحول في غير المباشر إلى اليوم السابق.",
+            rationale: "في الكلام غير المباشر تتحول (yesterday) إلى (the day before) أو (the previous day)."
+          },
+          {
+            id: 35, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Yes/No Question • السؤال بـ هل",
+            question: "Direct: \"Have you ever tried 3D printing?\" the teacher asked Ali.\nIndirect: The teacher asked Ali _______ he had ever tried 3D printing.",
+            options: ["that", "whether", "what", "to"],
+            answer: "whether",
+            hint: "السؤال يبدأ بفعل مساعد (Have)، فنربط بـ if أو whether.",
+            rationale: "عند تحويل سؤال (Yes/No) إلى غير مباشر، نربط بكلمة (if) أو (whether) ونحول الزمن إلى الماضي التام."
+          },
+          {
+            id: 36, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Wh-Question • السؤال بأداة استفهام",
+            question: "Direct: \"Where did you buy this smart watch?\" Rami asked me.\nIndirect: Rami asked me where _______ that smart watch.",
+            options: ["did I buy", "I bought", "I had bought", "had I bought"],
+            answer: "I had bought",
+            hint: "في السؤال غير المباشر نقدم الفاعل على الفعل، ونحول الماضي البسيط (did buy) إلى ماضٍ تام.",
+            rationale: "تتحول صيغة السؤال إلى جملة خبرية (فاعل + فعل) ويتحول الماضي البسيط إلى ماضٍ تام (I had bought)."
+          },
+          {
+            id: 37, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Imperative • الجملة الأمرية المثبتة",
+            question: "Direct: \"Wear your safety goggles in the lab,\" the science teacher said to us.\nIndirect: The science teacher told us _______ our safety goggles in the lab.",
+            options: ["wear", "wearing", "to wear", "wore"],
+            answer: "to wear",
+            hint: "الأمر المثبت يُربط بـ (to + المصدر).",
+            rationale: "في الجملة الأمرية المثبتة نستخدم (told + المفعول + to + المصدر = to wear)."
+          },
+          {
+            id: 38, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Negative Imperative • الجملة الأمرية المنفية",
+            question: "Direct: \"Don't touch the ancient statues,\" the museum guard warned the visitors.\nIndirect: The museum guard warned the visitors _______ the ancient statues.",
+            options: ["to not touch", "not to touch", "don't touch", "not touching"],
+            answer: "not to touch",
+            hint: "النهي الذي يبدأ بـ Don't يتحول إلى (not to + المصدر).",
+            rationale: "عند تحويل الأمر المنفي إلى غير مباشر نستخدم (not to + المصدر = not to touch)."
+          },
+          {
+            id: 39, topic: "speech", kind: "Rewrite",
+            topicLabel: "Rewrite • Indirect Speech",
+            question: "Choose the correct rewrite using (promised):\n\"I will send you the link tonight,\" Karim said to Mona.",
+            options: [
+              "Karim promised Mona that he will send her the link tonight.",
+              "Karim promised Mona that he would send her the link that night.",
+              "Karim promised Mona to sending her the link that night.",
+              "Karim promised Mona that he sends her the link that night."
+            ],
+            answer: "Karim promised Mona that he would send her the link that night.",
+            hint: "تتحول will إلى would، وتتحول tonight إلى that night.",
+            rationale: "التحويل الصحيح: (promised Mona that he would send her the link that night)."
+          },
+          {
+            id: 40, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Statement (Scientific Fact) • حقيقة علمية",
+            question: "Our teacher said that water _______ at 100 degrees Celsius.",
+            options: ["boiled", "boils", "had boiled", "was boiling"],
+            answer: "boils",
+            hint: "الحقائق العلمية الثابتة لا يتغير زمنها حتى لو كان فعل القول ماضياً.",
+            rationale: "تبقى الحقائق العلمية في زمن المضارع البسيط (boils) في الكلام غير المباشر."
+          },
+          {
+            id: 41, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Modals • تحويل الأفعال الناقصة",
+            question: "Direct: Hoda said, \"I can solve this coding puzzle easily.\"\nIndirect: Hoda said that she _______ solve that coding puzzle easily.",
+            options: ["can", "could", "will", "may"],
+            answer: "could",
+            hint: "الفعل الناقص can يتحول إلى ماضيه في غير المباشر.",
+            rationale: "يتحول الفعل (can) إلى (could) عند وجود فعل قول في الماضي (said)."
+          },
+          {
+            id: 42, topic: "speech", kind: "Rewrite",
+            topicLabel: "Rewrite • Indirect Question",
+            question: "Choose the correct rewrite using (asked):\n\"When will the space documentary start?\" Omar said to me.",
+            options: [
+              "Omar asked me when the space documentary would start.",
+              "Omar asked me when would the space documentary start.",
+              "Omar asked me when the space documentary will start.",
+              "Omar asked me if the space documentary would start."
+            ],
+            answer: "Omar asked me when the space documentary would start.",
+            hint: "نحتفظ بأداة الاستفهام when ونضع بعدها الفاعل ثم would + المصدر.",
+            rationale: "الترتيب الصحيح للسؤال غير المباشر بأداة استفهام: (when + الفاعل + would start)."
+          },
+
+          // --- 4. PARTS OF SPEECH (8 Questions) ---
+          {
+            id: 43, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Innovation drives sustainable development in modern Egypt,\" what part of speech is \"Innovation\"?",
+            options: ["Verb", "Abstract Noun", "Adjective", "Adverb"],
+            answer: "Abstract Noun",
+            hint: "كلمة Innovation (الابتكار) اسم معنوي جاء في موقع الفاعل.",
+            rationale: "كلمة Innovation اسم معنوي (Abstract Noun) يدل على فكرة أو مفهوم ويقع فاعلاً للجملة."
+          },
+          {
+            id: 44, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"The engineers tested the prototype carefully,\" what part of speech is \"carefully\"?",
+            options: ["Adjective", "Adverb", "Noun", "Preposition"],
+            answer: "Adverb",
+            hint: "كلمة carefully تصف طريقة إجراء الاختبار (tested).",
+            rationale: "كلمة carefully (بحرص) هي حال/ظرف (Adverb) لأنها تصف الفعل (tested)."
+          },
+          {
+            id: 45, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Although the desert is harsh, many creatures survive there,\" what part of speech is \"Although\"?",
+            options: ["Preposition", "Conjunction", "Interjection", "Pronoun"],
+            answer: "Conjunction",
+            hint: "كلمة Although تربط بين جملتين كاملتين بينهما تناقض.",
+            rationale: "كلمة Although (بالرغم من أن) هي أداة ربط (Conjunction) تربط جملتين."
+          },
+          {
+            id: 46, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Solar panels are installed beneath the glass roof,\" what part of speech is \"beneath\"?",
+            options: ["Preposition", "Adverb", "Verb", "Conjunction"],
+            answer: "Preposition",
+            hint: "كلمة beneath توضح المكان بالنسبة للاسم الذي يليها (the glass roof).",
+            rationale: "كلمة beneath (تحت/أسفل) هي حرف جر (Preposition) يوضح العلاقة المكانية."
+          },
+          {
+            id: 47, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech (Context Shift) • تغير القسم حسب السياق",
+            question: "In the sentence \"Please water the desert plants every morning,\" what part of speech is \"water\"?",
+            options: ["Noun", "Verb", "Adjective", "Adverb"],
+            answer: "Verb",
+            hint: "كلمة water هنا تعني (يسقي/يروي) بعد Please في جملة أمرية.",
+            rationale: "كلمة water في هذا السياق جاءت بمعنى (يسقي) فهي فعل (Verb) وليست اسماً."
+          },
+          {
+            id: 48, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"The museum displayed a rare golden mask,\" what part of speech is \"golden\"?",
+            options: ["Noun", "Adjective", "Adverb", "Pronoun"],
+            answer: "Adjective",
+            hint: "كلمة golden تصف الاسم (mask).",
+            rationale: "كلمة golden (ذهبي) هي صفة (Adjective) تصف الاسم الذي بعدها (mask)."
+          },
+          {
+            id: 49, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"The students presented their own eco-projects,\" what part of speech is \"their\"?",
+            options: ["Possessive Adjective / Determiner", "Verb", "Preposition", "Conjunction"],
+            answer: "Possessive Adjective / Determiner",
+            hint: "كلمة their تسبق الاسم لتدل على الملكية.",
+            rationale: "كلمة their صفة ملكية (Possessive Adjective/Determiner) تسبق الاسم المملوك (eco-projects)."
+          },
+          {
+            id: 50, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Bravo! Your team won the robotics shield,\" what part of speech is \"Bravo!\"?",
+            options: ["Interjection", "Adverb", "Conjunction", "Noun"],
+            answer: "Interjection",
+            hint: "كلمة Bravo! تعبر عن الإعجاب والتشجيع وتنتهي بعلامة تعجب.",
+            rationale: "كلمة Bravo! هي صيغة تعجب واستحسان (Interjection)."
+          }
+        ]
+      },
+
+      // =======================================================================
+      // MODEL 2: PREP 2 — HELLO PLUS: BEYOND WORDS 2 (50 QUESTIONS)
+      // =======================================================================
+      prep2: {
+        title: "نموذج الصف الثاني الإعدادي — المدارس الرسمية المتميزة لغات",
+        shortLabel: "الصف الثاني الإعدادي (Hello Plus 2)",
+        desc: "أسئلة اختيار من متعدد وإعادة صياغة (Rewrite) وفق منهج Hello Plus: Beyond Words 2 (الذكاء الاصطناعي، الاستدامة البيئية، مهارات القرن الـ 21) مع تركيز مكثف على قاعدة IF الحالة الثالثة.",
+        questions: [
+          // --- 1. ALL 12 TENSES (18 Questions) ---
+          {
+            id: 1, topic: "tenses", kind: "MCQ",
+            topicLabel: "1. Present Simple • المضارع البسيط",
+            question: "Artificial intelligence _______ huge amounts of medical data in seconds.",
+            options: ["analyse", "analyses", "is analysing", "analysed"],
+            answer: "analyses",
+            hint: "الفاعل مفرد غير معدود (Artificial intelligence) والجملة تعبر عن قدرة وحقيقة علمية.",
+            rationale: "نستخدم المضارع البسيط (analyses) للتعبير عن الحقائق العلمية والتقنية مع الفاعل المفرد."
+          },
+          {
+            id: 2, topic: "tenses", kind: "MCQ",
+            topicLabel: "2. Present Continuous • المضارع المستمر",
+            question: "At the moment, marine biologists _______ coral reefs in Marsa Alam.",
+            options: ["monitor", "monitored", "are monitoring", "have monitored"],
+            answer: "are monitoring",
+            hint: "عبارة At the moment تدل على حدث يقع حالياً.",
+            rationale: "نستخدم المضارع المستمر (are monitoring) لوجود عبارة (At the moment) الدالة على الاستمرار في الحاضر."
+          },
+          {
+            id: 3, topic: "tenses", kind: "MCQ",
+            topicLabel: "3. Present Perfect • المضارع التام",
+            question: "Our school _______ already _______ three environmental awards this year.",
+            options: ["has / won", "have / won", "did / win", "was / winning"],
+            answer: "has / won",
+            hint: "كلمة already تأتي بين has والتصريف الثالث في المضارع التام.",
+            rationale: "نستخدم المضارع التام (has already won) للتعبير عن إنجاز تم حديثاً في فترة زمنية لم تنتهِ بعد (this year)."
+          },
+          {
+            id: 4, topic: "tenses", kind: "MCQ",
+            topicLabel: "4. Present Perfect Continuous • المضارع التام المستمر",
+            question: "How long _______ renewable energy engineers _______ on the Benban Solar Park?",
+            options: ["have / been working", "did / work", "are / working", "had / worked"],
+            answer: "have / been working",
+            hint: "أداة الاستفهام How long تسأل عن مدة استمرار العمل حتى الآن.",
+            rationale: "نستخدم المضارع التام المستمر (have ... been working) للسؤال عن مدة حدث بدأ في الماضي وما زال مستمراً."
+          },
+          {
+            id: 5, topic: "tenses", kind: "MCQ",
+            topicLabel: "5. Past Simple • الماضي البسيط",
+            question: "Last month, our debating society _______ a seminar on digital citizenship.",
+            options: ["organises", "has organised", "organised", "was organising"],
+            answer: "organised",
+            hint: "عبارة Last month تدل على زمن ماضٍ منتهٍ.",
+            rationale: "نستخدم الماضي البسيط (organised) لوجود علامة زمنية محددة في الماضي (Last month)."
+          },
+          {
+            id: 6, topic: "tenses", kind: "MCQ",
+            topicLabel: "6. Past Continuous • الماضي المستمر",
+            question: "Just as the drone _______ over the archaeological site, a sandstorm began.",
+            options: ["flew", "was flying", "flies", "has flown"],
+            answer: "was flying",
+            hint: "رابط Just as يعمل مثل While ويأتي بعده ماضٍ مستمر.",
+            rationale: "نستخدم الماضي المستمر (was flying) بعد Just as للتعبير عن حدث كان مستمراً وقطعه حدث قصير (began)."
+          },
+          {
+            id: 7, topic: "tenses", kind: "MCQ",
+            topicLabel: "7. Past Perfect • الماضي التام",
+            question: "No sooner _______ the researchers published their findings than the media reported them.",
+            options: ["have", "had", "did", "were"],
+            answer: "had",
+            hint: "تُستخدم No sooner ... than مع الماضي التام في صيغة تقديم الفعل المساعد على الفاعل.",
+            rationale: "قاعدة (No sooner + had + الفاعل + P.P. ... than + ماضٍ بسيط) للتعبير عن تتابع سريع لحدثين في الماضي."
+          },
+          {
+            id: 8, topic: "tenses", kind: "MCQ",
+            topicLabel: "8. Past Perfect Continuous • الماضي التام المستمر",
+            question: "The athletes were exhausted because they _______ at high altitude for three weeks.",
+            options: ["trained", "had been training", "have been training", "are training"],
+            answer: "had been training",
+            hint: "التدريب استمر لمدة 3 أسابيع قبل شعورهم بالإرهاق في الماضي.",
+            rationale: "نستخدم الماضي التام المستمر (had been training) لبيان استمرار السبب لفترة زمنية قبل نتيجة في الماضي."
+          },
+          {
+            id: 9, topic: "tenses", kind: "MCQ",
+            topicLabel: "9. Future Simple • المستقبل البسيط",
+            question: "Watch out! That stack of lab equipment _______ off the trolley.",
+            options: ["will fall", "is going to fall", "falls", "fell"],
+            answer: "is going to fall",
+            hint: "وجود دليل حالي مرئي (Watch out!) على وشك وقوع الشيء.",
+            rationale: "نستخدم (am/is/are going to + المصدر) للتنبؤ القائم على دليل مادي واضح أمام أعيننا."
+          },
+          {
+            id: 10, topic: "tenses", kind: "MCQ",
+            topicLabel: "10. Future Continuous • المستقبل المستمر",
+            question: "At 11 a.m. tomorrow, the Minister of Education _______ the new STEM school.",
+            options: ["will inaugurate", "will be inaugurating", "inaugurated", "has inaugurated"],
+            answer: "will be inaugurating",
+            hint: "تحديد ساعة معينة غداً يدل على حدث سيكون جارياً في تلك اللحظة.",
+            rationale: "نستخدم المستقبل المستمر (will be inaugurating) للتعبير عن حدث سيكون مستمراً في وقت محدد مستقبلاً."
+          },
+          {
+            id: 11, topic: "tenses", kind: "MCQ",
+            topicLabel: "11. Future Perfect • المستقبل التام",
+            question: "By the time you return from London, we _______ our new science wing.",
+            options: ["will build", "will have built", "built", "are building"],
+            answer: "will have built",
+            hint: "رابط By the time متبوعاً بمضارع بسيط يقابله مستقبل تام.",
+            rationale: "قاعدة (By the time + مضارع بسيط -> مستقبل تام will have built) للدلالة على اكتمال الفعل قبل حدث مستقبلي آخر."
+          },
+          {
+            id: 12, topic: "tenses", kind: "MCQ",
+            topicLabel: "12. Future Perfect Continuous • المستقبل التام المستمر",
+            question: "By next December, Dr. Amr _______ at the Space Agency for a full decade.",
+            options: ["will serve", "will have been serving", "served", "serves"],
+            answer: "will have been serving",
+            hint: "تجمع الجملة بين (By next December) ومدة الاستمرار (for a full decade).",
+            rationale: "نستخدم المستقبل التام المستمر (will have been serving) لقياس مدة استمرار العمل حتى نقطة زمنية مستقبلية."
+          },
+          {
+            id: 13, topic: "tenses", kind: "Rewrite",
+            topicLabel: "Rewrite • الأزمنة (Present Perfect)",
+            question: "Choose the correct rewrite using (for):\n\"The last time Mariam visited Siwa Oasis was five years ago.\"",
+            options: [
+              "Mariam hasn't visited Siwa Oasis for five years.",
+              "Mariam didn't visit Siwa Oasis for five years.",
+              "Mariam hasn't visited Siwa Oasis since five years.",
+              "Mariam wasn't visiting Siwa Oasis for five years."
+            ],
+            answer: "Mariam hasn't visited Siwa Oasis for five years.",
+            hint: "عند التحويل من The last time ... was ... ago نستخدم مضارعاً تاماً منفياً مع for.",
+            rationale: "التحويل الصحيح: (hasn't visited ... for five years) للتعبير عن عدم وقوع الفعل منذ خمس سنوات."
+          },
+          {
+            id: 14, topic: "tenses", kind: "Rewrite",
+            topicLabel: "Rewrite • الأزمنة (Past Perfect)",
+            question: "Choose the correct rewrite using (Before):\n\"The technician repaired the server, and then the website went live.\"",
+            options: [
+              "Before the technician repaired the server, the website had gone live.",
+              "Before the website went live, the technician had repaired the server.",
+              "Before the website had gone live, the technician repaired the server.",
+              "Before the website goes live, the technician repaired the server."
+            ],
+            answer: "Before the website went live, the technician had repaired the server.",
+            hint: "بعد Before يأتي الحدث الثاني في الماضي البسيط، والحدث الأول في الماضي التام.",
+            rationale: "الحدث الأول هو إصلاح الخادم (had repaired)، والحدث الثاني هو تشغيل الموقع بعد Before (went live)."
+          },
+          {
+            id: 15, topic: "tenses", kind: "MCQ",
+            topicLabel: "Present Perfect • التجارب والخبرات",
+            question: "This is the most inspiring documentary our class _______ ever _______.",
+            options: ["has / watched", "have / watched", "did / watch", "was / watching"],
+            answer: "has / watched",
+            hint: "مع صيغة التفضيل (the most ...) نستخدم المضارع التام مع ever.",
+            rationale: "نستخدم المضارع التام (has ever watched) بعد صيغة التفضيل للتعبير عن تجربة فريدة."
+          },
+          {
+            id: 16, topic: "tenses", kind: "MCQ",
+            topicLabel: "Past Simple • عادة سابقة (used to)",
+            question: "People _______ letters by post before email became widespread.",
+            options: ["send", "used to send", "are sending", "have sent"],
+            answer: "used to send",
+            hint: "عادة كانت متكررة في الماضي ولم تعد تحدث بنفس الشكل الآن.",
+            rationale: "نستخدم (used to + المصدر = used to send) للتعبير عن عادات ماضية تغيرت في الحاضر."
+          },
+          {
+            id: 17, topic: "tenses", kind: "MCQ",
+            topicLabel: "Present Continuous • الترتيبات",
+            question: "Everything is arranged; the delegation _______ Cairo Airport at 6 a.m. tomorrow.",
+            options: ["leaves", "is leaving", "left", "has left"],
+            answer: "is leaving",
+            hint: "عبارة Everything is arranged تشير إلى ترتيبات مستقبلية مكتملة.",
+            rationale: "نستخدم المضارع المستمر (is leaving) للتعبير عن ترتيبات مستقبلية تم الإعداد لها."
+          },
+          {
+            id: 18, topic: "tenses", kind: "MCQ",
+            topicLabel: "Past Continuous • حدث مستمر في الماضي",
+            question: "What _______ you _______ at 8 p.m. yesterday when I called you?",
+            options: ["did / do", "were / doing", "have / done", "had / done"],
+            answer: "were / doing",
+            hint: "تحديد ساعة معينة في الماضي (at 8 p.m. yesterday) يدل على الاستمرار وقتها.",
+            rationale: "نستخدم الماضي المستمر (were you doing) للسؤال عن فعل كان مستمراً في وقت محدد في الماضي."
+          },
+
+          // --- 2. CONDITIONALS WITH HEAVY FOCUS ON THIRD CONDITIONAL (14 Questions) ---
+          {
+            id: 19, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional • الحالة الثالثة لـ IF",
+            question: "If the programmers had tested the app thoroughly, they _______ the security bug.",
+            options: ["will detect", "would detect", "would have detected", "detected"],
+            answer: "would have detected",
+            hint: "فعل الشرط ماضٍ تام (had tested)، فنحتاج في جواب الشرط إلى would have + P.P..",
+            rationale: "الحالة الثالثة لـ IF: إذا جاء بعد If ماضي تام (had tested)، يكون جواب الشرط (would have detected)."
+          },
+          {
+            id: 20, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional • الحالة الثالثة لـ IF",
+            question: "We would have arrived at the conference on time if the flight _______ delayed.",
+            options: ["wasn't", "hadn't been", "wouldn't be", "hasn't been"],
+            answer: "hadn't been",
+            hint: "الرحلة تأخرت في الماضي، ونحتاج بعد if إلى ماضٍ تام منفي مبني للمجهول.",
+            rationale: "في الحالة الثالثة نستخدم الماضي التام المنفي المبني للمجهول (hadn't been delayed) بعد if."
+          },
+          {
+            id: 21, topic: "conditionals", kind: "Rewrite",
+            topicLabel: "Rewrite • Third Conditional (If)",
+            question: "Choose the correct rewrite using (If):\n\"Hana didn't win the scholarship because she missed the application deadline.\"",
+            options: [
+              "If Hana hadn't missed the application deadline, she would have won the scholarship.",
+              "If Hana had missed the application deadline, she would have won the scholarship.",
+              "If Hana didn't miss the application deadline, she would win the scholarship.",
+              "If Hana hadn't missed the application deadline, she wouldn't have won the scholarship."
+            ],
+            answer: "If Hana hadn't missed the application deadline, she would have won the scholarship.",
+            hint: "نعكس الإثبات والنفي في الجملتين مع تحويلهما للحالة الثالثة (ماضٍ تام + would have P.P.).",
+            rationale: "السبب المثبت (missed) يتحول إلى ماضٍ تام منفي (hadn't missed)، والنتيجة المنفية (didn't win) تتحول إلى (would have won)."
+          },
+          {
+            id: 22, topic: "conditionals", kind: "Rewrite",
+            topicLabel: "Rewrite • Third Conditional (Had Inversion)",
+            question: "Choose the correct rewrite starting with (Had):\n\"If the coastguard hadn't spotted the boat, the sailors would have been in danger.\"",
+            options: [
+              "Had the coastguard not spotted the boat, the sailors would have been in danger.",
+              "Hadn't the coastguard spotted the boat, the sailors would have been in danger.",
+              "Had the coastguard spotted the boat, the sailors would have been in danger.",
+              "Had spotted the coastguard the boat, the sailors would have been in danger."
+            ],
+            answer: "Had the coastguard not spotted the boat, the sailors would have been in danger.",
+            hint: "في الصيغة المقلوبة المنفية نضع (Had + الفاعل + not + التصريف الثالث).",
+            rationale: "عند تقديم Had في النفي لا نستخدم Hadn't في أول الجملة، بل الصيغة الرسمية هي: (Had + Subject + not + P.P.)."
+          },
+          {
+            id: 23, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Unless) • استخدام Unless في الحالة الثالثة",
+            question: "Unless Dr. Magdi _______ the patient immediately, his condition would have worsened.",
+            options: ["operated on", "had operated on", "operates on", "would operate on"],
+            answer: "had operated on",
+            hint: "بعد Unless في الحالة الثالثة نستخدم الماضي التام المثبت.",
+            rationale: "تُستخدم Unless بمعنى (لولا / إذا لم) ويأتي بعدها في الحالة الثالثة ماضٍ تام (had operated on)."
+          },
+          {
+            id: 24, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Might/Could) • الحالة الثالثة",
+            question: "If you had asked for my advice before buying that laptop, I _______ you a better model.",
+            options: ["might recommend", "might have recommended", "will recommend", "recommended"],
+            answer: "might have recommended",
+            hint: "في الحالة الثالثة نستخدم (would / could / might + have + P.P.).",
+            rationale: "صيغة الاحتمال في الحالة الثالثة هي (might have + P.P. = might have recommended)."
+          },
+          {
+            id: 25, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Without / But for) • بدائل IF في الحالة الثالثة",
+            question: "_______ your generous support, our charity campaign wouldn't have succeeded.",
+            options: ["If", "Unless", "But for", "In case"],
+            answer: "But for",
+            hint: "يلي الفراغ عبارة اسمية (your generous support) وليس جملة كاملة.",
+            rationale: "نستخدم (But for + اسم/V-ing) بمعنى (لولا) كبديل لـ If المنفية في الحالة الثانية والثالثة."
+          },
+          {
+            id: 26, topic: "conditionals", kind: "Rewrite",
+            topicLabel: "Rewrite • Third Conditional (If)",
+            question: "Choose the correct rewrite using (If):\n\"I felt exhausted during the exam because I had stayed up all night.\"",
+            options: [
+              "If I hadn't stayed up all night, I wouldn't have felt exhausted during the exam.",
+              "If I had stayed up all night, I wouldn't have felt exhausted during the exam.",
+              "If I didn't stay up all night, I wouldn't feel exhausted during the exam.",
+              "If I hadn't stayed up all night, I would have felt exhausted during the exam."
+            ],
+            answer: "If I hadn't stayed up all night, I wouldn't have felt exhausted during the exam.",
+            hint: "السهر طوال الليل هو السبب، والشعور بالإرهاق هو النتيجة؛ نعكس كليهما في الحالة الثالثة.",
+            rationale: "التحويل المنطقي الصحيح: لو لم أسهر طوال الليل (hadn't stayed up)، لما شعرت بالإرهاق (wouldn't have felt)."
+          },
+          {
+            id: 27, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Question) • السؤال في الحالة الثالثة",
+            question: "How _______ to the coastal town if the main highway had been flooded?",
+            options: ["would they travel", "would they have travelled", "will they travel", "did they travel"],
+            answer: "would they have travelled",
+            hint: "فعل الشرط ماضٍ تام (had been flooded)، فنحتاج لصيغة السؤال في الحالة الثالثة.",
+            rationale: "صيغة السؤال في الحالة الثالثة هي (would + الفاعل + have + P.P. = would they have travelled)."
+          },
+          {
+            id: 28, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Zero Conditional • الحالة الصفرية",
+            question: "If metal _______ cooled, it contracts.",
+            options: ["is", "was", "will be", "had been"],
+            answer: "is",
+            hint: "انكماش المعادن بالتبريد قانون فيزيائي ثابت.",
+            rationale: "في الحالة الصفرية (Zero Conditional) المبنية للمجهول نستخدم مضارعاً بسيطاً (is cooled) في جملة الشرط."
+          },
+          {
+            id: 29, topic: "conditionals", kind: "MCQ",
+            topicLabel: "First Conditional (Should Inversion) • صيغة Should",
+            question: "_______ you encounter any technical glitches during the online test, inform the supervisor.",
+            options: ["Should", "Had", "Were", "Did"],
+            answer: "Should",
+            hint: "جواب الشرط فعل أمر (inform)، وتحل Should محل If في الحالة الأولى.",
+            rationale: "في أسلوب المستوى الرفيع تحل (Should + الفاعل + المصدر) محل If في الحالة الأولى."
+          },
+          {
+            id: 30, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Second Conditional • الحالة الثانية لـ IF",
+            question: "If humans _______ on Mars today, they would need pressurized habitats.",
+            options: ["live", "lived", "had lived", "will live"],
+            answer: "lived",
+            hint: "جواب الشرط (would need) يدل على افتراض غير حقيقي في الحاضر (today).",
+            rationale: "الحالة الثانية (Second Conditional): نستخدم الماضي البسيط (lived) بعد If مع (would need)."
+          },
+          {
+            id: 31, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional • الحالة الثالثة لـ IF",
+            question: "If the team _______ the calibration error before launch, the satellite would have entered the right orbit.",
+            options: ["corrected", "had corrected", "corrects", "would correct"],
+            answer: "had corrected",
+            hint: "جواب الشرط (would have entered) يشير إلى الحالة الثالثة.",
+            rationale: "نستخدم الماضي التام (had corrected) بعد If ليتوافق مع جواب الشرط في الحالة الثالثة."
+          },
+          {
+            id: 32, topic: "conditionals", kind: "Rewrite",
+            topicLabel: "Rewrite • Third Conditional (Without)",
+            question: "Choose the correct rewrite using (Without):\n\"If the firefighters hadn't arrived on time, the library would have burned down.\"",
+            options: [
+              "Without the firefighters' timely arrival, the library would have burned down.",
+              "Without the firefighters hadn't arrived on time, the library would have burned down.",
+              "Without the firefighters arrived on time, the library would burn down.",
+              "Without the firefighters' timely arrival, the library will burn down."
+            ],
+            answer: "Without the firefighters' timely arrival, the library would have burned down.",
+            hint: "كلمة Without يتبعها اسم (Noun phrase) وليس جملة فعلية.",
+            rationale: "تُستخدم (Without + اسم) كبديل لـ (If ... hadn't) ويبقى جواب الشرط في الحالة الثالثة (would have burned down)."
+          },
+
+          // --- 3. DIRECT & INDIRECT SPEECH (10 Questions) ---
+          {
+            id: 33, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Statement • الجملة الخبرية",
+            question: "Direct: \"I have never seen such a clear night sky,\" the astronomer said.\nIndirect: The astronomer said that he _______ such a clear night sky.",
+            options: ["has never seen", "had never seen", "never saw", "was never seeing"],
+            answer: "had never seen",
+            hint: "المضارع التام (have never seen) يتحول في غير المباشر إلى ماضٍ تام.",
+            rationale: "عندما يكون فعل القول ماضياً (said)، يتحول المضارع التام إلى الماضي التام (had never seen)."
+          },
+          {
+            id: 34, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Statement (Demonstratives) • تحويل أسماء الإشارة",
+            question: "Direct: \"We will launch this green initiative tomorrow,\" the manager announced.\nIndirect: The manager announced that they would launch _______ green initiative the following day.",
+            options: ["this", "that", "these", "here"],
+            answer: "that",
+            hint: "كلمة الإشارة للقريب (this) تتحول للبعيد (that) في الكلام غير المباشر.",
+            rationale: "تتحول (this) إلى (that) و(tomorrow) إلى (the following day) في الكلام المنقول."
+          },
+          {
+            id: 35, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Wh-Question • السؤال بأداة استفهام",
+            question: "Direct: \"Why hasn't the data been uploaded yet?\" the supervisor asked.\nIndirect: The supervisor inquired why _______ yet.",
+            options: ["hadn't the data been uploaded", "the data hadn't been uploaded", "the data hasn't been uploaded", "didn't the data upload"],
+            answer: "the data hadn't been uploaded",
+            hint: "نحول صيغة السؤال إلى جملة خبرية (فاعل + فعل ماضٍ تام).",
+            rationale: "الترتيب الصحيح للسؤال المنقول: (why + الفاعل the data + الفعل في الماضي التام hadn't been uploaded)."
+          },
+          {
+            id: 36, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Yes/No Question • السؤال بـ هل",
+            question: "Direct: \"Did you attend the robotics workshop last Friday?\" Salma asked me.\nIndirect: Salma asked me if I _______ the robotics workshop the Friday before.",
+            options: ["attended", "had attended", "have attended", "was attending"],
+            answer: "had attended",
+            hint: "السؤال المباشر في الماضي البسيط (Did ... attend)، فيتحول إلى ماضٍ تام.",
+            rationale: "يتحول الماضي البسيط في السؤال المباشر إلى ماضٍ تام (had attended) مع تحويل last Friday إلى the Friday before."
+          },
+          {
+            id: 37, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Advice / Request • النصيحة والطلب",
+            question: "Direct: \"You should back up your cloud storage regularly,\" the IT specialist said to me.\nIndirect: The IT specialist advised me _______ my cloud storage regularly.",
+            options: ["back up", "to back up", "backing up", "backed up"],
+            answer: "to back up",
+            hint: "الفعل advised يتبعه (المفعول + to + المصدر).",
+            rationale: "نستخدم صيغة (advised + المفعول + to + المصدر = to back up) لنقل النصيحة."
+          },
+          {
+            id: 38, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Negative Command • النهي غير المباشر",
+            question: "Direct: \"Don't share your passwords with anyone,\" our teacher warned us.\nIndirect: Our teacher warned us _______ our passwords with anyone.",
+            options: ["not to share", "to not share", "don't share", "not sharing"],
+            answer: "not to share",
+            hint: "النهي غير المباشر يُصاغ بـ (not to + المصدر).",
+            rationale: "الصيغة القياسية للنهي في الكلام المنقول هي (warned + المفعول + not to + المصدر = not to share)."
+          },
+          {
+            id: 39, topic: "speech", kind: "Rewrite",
+            topicLabel: "Rewrite • Indirect Speech",
+            question: "Choose the correct rewrite using (told):\n\"I am preparing for the English Olympiad right now,\" Ziad said to his father.",
+            options: [
+              "Ziad told his father that he was preparing for the English Olympiad then.",
+              "Ziad told to his father that he was preparing for the English Olympiad then.",
+              "Ziad told his father that he is preparing for the English Olympiad right now.",
+              "Ziad told his father that he had prepared for the English Olympiad then."
+            ],
+            answer: "Ziad told his father that he was preparing for the English Olympiad then.",
+            hint: "الفعل told لا يأخذ حرف الجر to، وتتحول right now إلى then.",
+            rationale: "التحويل الصحيح: (told his father that he was preparing ... then)."
+          },
+          {
+            id: 40, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Speech (No Tense Shift) • فعل قول مضارع",
+            question: "The principal always says that hard work _______ to excellence.",
+            options: ["led", "leads", "had led", "was leading"],
+            answer: "leads",
+            hint: "فعل القول في المضارع البسيط (says)، كما أنها حقيقة عامة.",
+            rationale: "إذا كان فعل القول مضارعاً (says)، لا نغير زمن الفعل داخل الجملة المنقولة (leads)."
+          },
+          {
+            id: 41, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Modals • تحويل must",
+            question: "Direct: \"We must reduce carbon emissions,\" the scientist stated.\nIndirect: The scientist stated that they _______ reduce carbon emissions.",
+            options: ["must", "had to", "will have to", "have to"],
+            answer: "had to",
+            hint: "كلمة must الدالة على الإلزام تتحول في الماضي غير المباشر إلى had to.",
+            rationale: "تتحول (must) إلى (had to) عند نقل الإلزام في الزمن الماضي."
+          },
+          {
+            id: 42, topic: "speech", kind: "Rewrite",
+            topicLabel: "Rewrite • Indirect Question",
+            question: "Choose the correct rewrite using (wanted to know):\n\"How much energy does this turbine generate?\" the student asked.",
+            options: [
+              "The student wanted to know how much energy that turbine generated.",
+              "The student wanted to know how much energy did that turbine generate.",
+              "The student wanted to know how much energy that turbine generates.",
+              "The student wanted to know if that turbine generated energy."
+            ],
+            answer: "The student wanted to know how much energy that turbine generated.",
+            hint: "نحذف الفعل المساعد does ونحول الفعل الأساسي للماضي البسيط (generated).",
+            rationale: "الترتيب الخبري الصحيح: (how much energy + الفاعل that turbine + الفعل الماضي generated)."
+          },
+
+          // --- 4. PARTS OF SPEECH (8 Questions) ---
+          {
+            id: 43, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Sustainability is essential for future generations,\" what part of speech is \"essential\"?",
+            options: ["Noun", "Adjective", "Adverb", "Verb"],
+            answer: "Adjective",
+            hint: "كلمة essential (أساسي/ضروري) جاءت بعد verb to be لتصف الاسم Sustainability.",
+            rationale: "كلمة essential هي صفة (Adjective) تصف الفاعل (Sustainability)."
+          },
+          {
+            id: 44, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"The satellite transmits signals remarkably fast,\" what part of speech is \"remarkably\"?",
+            options: ["Adjective", "Adverb", "Noun", "Preposition"],
+            answer: "Adverb",
+            hint: "كلمة remarkably تصف الظرف الذي يليها (fast) وتقوي معناه.",
+            rationale: "الظرف (Adverb) يمكن أن يصف فعلاً أو صفة أو ظرفاً آخر مثل (fast) في هذه الجملة."
+          },
+          {
+            id: 45, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech (Context Shift) • تغير القسم حسب السياق",
+            question: "In the sentence \"The sudden light blinded the driver for a second,\" what part of speech is \"light\"?",
+            options: ["Adjective", "Noun", "Verb", "Adverb"],
+            answer: "Noun",
+            hint: "كلمة light مسبوقة بأداة التعريف (The) والصفة (sudden).",
+            rationale: "كلمة light هنا تعني (الضوء) وتقع فاعلاً للجملة فهي اسم (Noun)."
+          },
+          {
+            id: 46, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Neither the storm nor the rough waves stopped the expedition,\" what part of speech is \"nor\"?",
+            options: ["Preposition", "Correlative Conjunction", "Interjection", "Pronoun"],
+            answer: "Correlative Conjunction",
+            hint: "كلمة nor تعمل مع Neither لربط عنصرين متماثلين.",
+            rationale: "كلمة nor هي أداة ربط مزدوجة (Correlative Conjunction) تُستخدم مع Neither."
+          },
+          {
+            id: 47, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"The submarine dived beneath the surface of the Mediterranean,\" what part of speech is \"beneath\"?",
+            options: ["Preposition", "Noun", "Adjective", "Verb"],
+            answer: "Preposition",
+            hint: "كلمة beneath يأتى بعدها عبارة اسمية (the surface) لتحدد المكان.",
+            rationale: "كلمة beneath هي حرف جر (Preposition) يربط الفعل بالمكان."
+          },
+          {
+            id: 48, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Scientists themselves were amazed by the discovery,\" what part of speech is \"themselves\"?",
+            options: ["Reflexive / Emphatic Pronoun", "Adjective", "Adverb", "Conjunction"],
+            answer: "Reflexive / Emphatic Pronoun",
+            hint: "كلمة themselves تُستخدم هنا لتأكيد الفاعل (Scientists).",
+            rationale: "كلمة themselves ضمير توكيد/انعكاس (Emphatic/Reflexive Pronoun)."
+          },
+          {
+            id: 49, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech (Context Shift) • تغير القسم حسب السياق",
+            question: "In the sentence \"We must record all observations in our lab logbook,\" what part of speech is \"record\"?",
+            options: ["Noun", "Verb", "Adjective", "Preposition"],
+            answer: "Verb",
+            hint: "كلمة record جاءت بعد الفعل الناقص must بمعنى (يسجل).",
+            rationale: "كلمة record هنا فعل (Verb) في صيغة المصدر بعد must."
+          },
+          {
+            id: 50, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Alas! The ancient manuscript was damaged by humidity,\" what part of speech is \"Alas!\"?",
+            options: ["Interjection", "Conjunction", "Adverb", "Pronoun"],
+            answer: "Interjection",
+            hint: "كلمة Alas! تعبر عن الأسف والحزن وتُتبع بعلامة تعجب.",
+            rationale: "كلمة Alas! هي صيغة تعجب وتأسف (Interjection)."
+          }
+        ]
+      },
+
+      // =======================================================================
+      // MODEL 3: PREP 3 — HELLO PLUS: BEYOND WORDS 3 (50 QUESTIONS)
+      // =======================================================================
+      prep3: {
+        title: "نموذج الصف الثالث الإعدادي (الشهادة الإعدادية) — المدارس الرسمية المتميزة لغات",
+        shortLabel: "الصف الثالث الإعدادي (Hello Plus 3)",
+        desc: "نموذج الشهادة الإعدادية للمدارس الرسمية المتميزة لغات وفق منهج Hello Plus: Beyond Words 3 بمستوى أسئلة التميز وإعادة الصياغة (Rewrite) وتركيز عميق على قاعدة IF الحالة الثالثة وصيغها المتقدمة.",
+        questions: [
+          // --- 1. ALL 12 TENSES (18 Questions) ---
+          {
+            id: 1, topic: "tenses", kind: "MCQ",
+            topicLabel: "1. Present Simple • المضارع البسيط",
+            question: "The new high-speed electric train _______ from Cairo to Aswan in less than six hours.",
+            options: ["travel", "travels", "is travelling", "has travelled"],
+            answer: "travels",
+            hint: "حقيقة عامة وجدول تشغيل ثابت للقطار السريع.",
+            rationale: "نستخدم المضارع البسيط (travels) للتعبير عن الحقائق وجداول التشغيل الثابتة مع الفاعل المفرد."
+          },
+          {
+            id: 2, topic: "tenses", kind: "MCQ",
+            topicLabel: "2. Present Continuous • المضارع المستمر",
+            question: "Global temperatures _______ steadily due to greenhouse gas emissions.",
+            options: ["rise", "rose", "are rising", "had risen"],
+            answer: "are rising",
+            hint: "التغيرات التدريجية المستمرة في الوقت الحاضر تُصاغ في المضارع المستمر.",
+            rationale: "نستخدم المضارع المستمر (are rising) للتعبير عن المواقف المتغيرة والاتجاهات المستمرة في الحاضر."
+          },
+          {
+            id: 3, topic: "tenses", kind: "MCQ",
+            topicLabel: "3. Present Perfect • المضارع التام",
+            question: "Rarely _______ our preparatory school seen such an outstanding cohort of young innovators.",
+            options: ["has", "have", "did", "was"],
+            answer: "has",
+            hint: "عند البدء بظرف نفي مثل Rarely نقدم الفعل المساعد على الفاعل المفرد (our school).",
+            rationale: "صيغة التقديم (Inversion) مع ظروف النفي في المضارع التام: (Rarely + has + الفاعل المفرد + P.P.)."
+          },
+          {
+            id: 4, topic: "tenses", kind: "MCQ",
+            topicLabel: "4. Present Perfect Continuous • المضارع التام المستمر",
+            question: "Economists _______ green hydrogen projects across the Suez Canal Economic Zone since 2021.",
+            options: ["developed", "have been developing", "are developing", "had developed"],
+            answer: "have been developing",
+            hint: "الحدث بدأ عام 2021 وما زال العمل جارياً فيه حتى الآن.",
+            rationale: "نستخدم المضارع التام المستمر (have been developing) للتركيز على استمرارية النشاط منذ نقطة زمنية (since 2021)."
+          },
+          {
+            id: 5, topic: "tenses", kind: "MCQ",
+            topicLabel: "5. Past Simple • الماضي البسيط",
+            question: "It's high time the local council _______ stricter regulations against industrial waste.",
+            options: ["enforces", "enforced", "has enforced", "will enforce"],
+            answer: "enforced",
+            hint: "تعبير It's high time + فاعل يتبعه ماضٍ بسيط غير حقيقي (Unreal Past).",
+            rationale: "بعد (It's time / It's high time + الفاعل) نستخدم الماضي البسيط (enforced) للتعبير عن ضرورة القيام بالفعل الآن."
+          },
+          {
+            id: 6, topic: "tenses", kind: "MCQ",
+            topicLabel: "6. Past Continuous • الماضي المستمر",
+            question: "While the archaeological team _______ the tomb, they uncovered a sealed chamber.",
+            options: ["excavated", "was excavating", "excavates", "had excavated"],
+            answer: "was excavating",
+            hint: "الحدث المستمر في الماضي (التنقيب) قطعه حدث مفاجئ (اكتشاف غرفة مغلقة).",
+            rationale: "نستخدم الماضي المستمر (was excavating) بعد While مع الفاعل المفرد الجمعي (team) كوحدة واحدة."
+          },
+          {
+            id: 7, topic: "tenses", kind: "MCQ",
+            topicLabel: "7. Past Perfect • الماضي التام",
+            question: "Hardly _______ the cyber-security team patched the system when a new attack was detected.",
+            options: ["has", "had", "did", "was"],
+            answer: "had",
+            hint: "تُستخدم Hardly ... when مع الماضي التام في صيغة التقديم.",
+            rationale: "قاعدة (Hardly + had + الفاعل + P.P. ... when + ماضٍ بسيط) لبيان وقوع حدث مباشرة عقب آخر في الماضي."
+          },
+          {
+            id: 8, topic: "tenses", kind: "MCQ",
+            topicLabel: "8. Past Perfect Continuous • الماضي التام المستمر",
+            question: "The negotiators were weary because they _______ the climate treaty for twelve hours straight.",
+            options: ["drafted", "had been drafting", "have been drafting", "were drafting"],
+            answer: "had been drafting",
+            hint: "استمرت صياغة المعاهدة 12 ساعة متواصلة قبل شعورهم بالإرهاق في الماضي.",
+            rationale: "نستخدم الماضي التام المستمر (had been drafting) لبيان استمرار السبب لفترة زمنية قبل حالة في الماضي."
+          },
+          {
+            id: 9, topic: "tenses", kind: "MCQ",
+            topicLabel: "9. Future Simple • المستقبل البسيط",
+            question: "I'm certain that quantum computing _______ cryptography within the next two decades.",
+            options: ["revolutionises", "will revolutionise", "revolutionised", "has revolutionised"],
+            answer: "will revolutionise",
+            hint: "عبارة I'm certain تدل على التنبؤ المستقبلي بدون دليل مادي حالي.",
+            rationale: "نستخدم (will + المصدر = will revolutionise) للتنبؤات بعد عبارات اليقين والاعتقاد مثل I'm certain."
+          },
+          {
+            id: 10, topic: "tenses", kind: "MCQ",
+            topicLabel: "10. Future Continuous • المستقبل المستمر",
+            question: "At this exact hour tomorrow, astronauts _______ a spacewalk outside the orbital station.",
+            options: ["will perform", "will be performing", "performed", "have performed"],
+            answer: "will be performing",
+            hint: "تحديد هذه الساعة غداً يدل على حدث سيكون قيد التنفيذ في تلك اللحظة.",
+            rationale: "نستخدم المستقبل المستمر (will be performing) لوصف حدث سيكون مستمراً في نقطة زمنية محددة مستقبلاً."
+          },
+          {
+            id: 11, topic: "tenses", kind: "MCQ",
+            topicLabel: "11. Future Perfect • المستقبل التام",
+            question: "By the time the summit concludes, delegates _______ a binding agreement on carbon neutrality.",
+            options: ["will sign", "will have signed", "signed", "are signing"],
+            answer: "will have signed",
+            hint: "بعد By the time + مضارع بسيط نستخدم المستقبل التام.",
+            rationale: "نستخدم المستقبل التام (will have signed) للدلالة على اكتمال التوقيع قبل ختام القمة."
+          },
+          {
+            id: 12, topic: "tenses", kind: "MCQ",
+            topicLabel: "12. Future Perfect Continuous • المستقبل التام المستمر",
+            question: "By next April, Professor Layla _______ marine biodiversity at Alexandria University for twenty-five years.",
+            options: ["will research", "will have been researching", "researched", "has researched"],
+            answer: "will have been researching",
+            hint: "نقطة زمنية مستقبلية (By next April) + مدة استمرار (for twenty-five years).",
+            rationale: "نستخدم المستقبل التام المستمر (will have been researching) لبيان مدة استمرار العمل حتى وقت محدد مستقبلاً."
+          },
+          {
+            id: 13, topic: "tenses", kind: "Rewrite",
+            topicLabel: "Rewrite • الأزمنة (Present Perfect)",
+            question: "Choose the correct rewrite using (It's):\n\"Nader hasn't attended an international youth forum since 2022.\"",
+            options: [
+              "It's four years since Nader last attended an international youth forum.",
+              "It's four years since Nader has attended an international youth forum.",
+              "It's four years since Nader attends an international youth forum.",
+              "It's four years since Nader had attended an international youth forum."
+            ],
+            answer: "It's four years since Nader last attended an international youth forum.",
+            hint: "قاعدة (It's + مدة زمنية + since + فاعل + last + ماضٍ بسيط).",
+            rationale: "عند التحويل لصيغة (It's + مدة + since) يأتي بعدها الفاعل ثم الماضي البسيط (last attended)."
+          },
+          {
+            id: 14, topic: "tenses", kind: "Rewrite",
+            topicLabel: "Rewrite • الأزمنة (Past Perfect)",
+            question: "Choose the correct rewrite using (until):\n\"The flight crew checked all navigation systems, and then the plane took off.\"",
+            options: [
+              "The plane didn't take off until the flight crew had checked all navigation systems.",
+              "The plane hadn't taken off until the flight crew checked all navigation systems.",
+              "The plane didn't take off until the flight crew checked all navigation systems.",
+              "The plane wasn't taking off until the flight crew had checked all navigation systems."
+            ],
+            answer: "The plane didn't take off until the flight crew had checked all navigation systems.",
+            hint: "قاعدة (ماضٍ بسيط منفي + until + ماضٍ تام).",
+            rationale: "لم تقلع الطائرة (didn't take off) حتى فحص الطاقم الأنظمة أولاً (had checked)."
+          },
+          {
+            id: 15, topic: "tenses", kind: "MCQ",
+            topicLabel: "Present Simple (Passive) • المبني للمجهول",
+            question: "Millions of tons of electronic waste _______ improperly around the globe every year.",
+            options: ["dispose", "are disposed of", "have disposed", "were disposing"],
+            answer: "are disposed of",
+            hint: "الفاعل (Millions of tons of waste) مفعول به في المعنى، والحدث يتكرر سنوياً.",
+            rationale: "نستخدم المضارع البسيط المبني للمجهول (are disposed of) للتعبير عن حقيقة متكررة."
+          },
+          {
+            id: 16, topic: "tenses", kind: "MCQ",
+            topicLabel: "Past Perfect • تتابع الأحداث",
+            question: "When I arrived at the theatre, I realised I _______ my digital ticket on my desk.",
+            options: ["leave", "left", "had left", "have left"],
+            answer: "had left",
+            hint: "نسيان التذكرة تم قبل الوصول إلى المسرح وإدراك الأمر.",
+            rationale: "نستخدم الماضي التام (had left) للتعبير عن الحدث الأقدم في الماضي."
+          },
+          {
+            id: 17, topic: "tenses", kind: "MCQ",
+            topicLabel: "Future Simple • الوعود والتهديد",
+            question: "Submit your research paper before midnight, or it _______ graded.",
+            options: ["isn't", "won't be", "wasn't", "hasn't been"],
+            answer: "won't be",
+            hint: "صيغة التحذير مع or يتبعها مستقبل بسيط (will / won't) مبني للمجهول.",
+            rationale: "نستخدم المستقبل البسيط المبني للمجهول المنفي (won't be graded) للتحذير بعد or."
+          },
+          {
+            id: 18, topic: "tenses", kind: "MCQ",
+            topicLabel: "Present Perfect • منذ وبداية الحدث",
+            question: "Dr. Samira has been a visiting scholar at Cambridge _______ she completed her doctorate.",
+            options: ["for", "since", "during", "while"],
+            answer: "since",
+            hint: "جاء بعد الفراغ جملة في الماضي البسيط (she completed) وقبله مضارع تام.",
+            rationale: "تُستخدم (since) كرابط زمني يسبقه مضارع تام ويتبعه ماضٍ بسيط."
+          },
+
+          // --- 2. CONDITIONALS WITH HEAVY FOCUS ON THIRD CONDITIONAL (14 Questions) ---
+          {
+            id: 19, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional • الحالة الثالثة لـ IF",
+            question: "If the engineers had foreseen the thermal expansion, the bridge _______ under extreme heat.",
+            options: ["wouldn't crack", "wouldn't have cracked", "won't crack", "didn't crack"],
+            answer: "wouldn't have cracked",
+            hint: "فعل الشرط ماضٍ تام (had foreseen)، فنحتاج في جواب الشرط إلى wouldn't have + P.P..",
+            rationale: "الحالة الثالثة لـ IF: مع الماضي التام (had foreseen) نستخدم (wouldn't have cracked) في جواب الشرط."
+          },
+          {
+            id: 20, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Passive) • الحالة الثالثة مبني للمجهول",
+            question: "The historic citadel _______ if restoration experts hadn't intervened in time.",
+            options: ["would collapse", "would have collapsed", "will collapse", "collapsed"],
+            answer: "would have collapsed",
+            hint: "فعل الشرط ماضٍ تام منفي (hadn't intervened) في الحالة الثالثة.",
+            rationale: "نستخدم (would have collapsed) في جواب الشرط ليتوافق مع الماضي التام بعد if."
+          },
+          {
+            id: 21, topic: "conditionals", kind: "Rewrite",
+            topicLabel: "Rewrite • Third Conditional (If)",
+            question: "Choose the correct rewrite using (If):\n\"Because Tarek didn't encrypt his hard drive, sensitive data was leaked.\"",
+            options: [
+              "If Tarek had encrypted his hard drive, sensitive data wouldn't have been leaked.",
+              "If Tarek hadn't encrypted his hard drive, sensitive data would have been leaked.",
+              "If Tarek encrypted his hard drive, sensitive data wouldn't be leaked.",
+              "If Tarek had encrypted his hard drive, sensitive data wouldn't have leaked."
+            ],
+            answer: "If Tarek had encrypted his hard drive, sensitive data wouldn't have been leaked.",
+            hint: "نحول السبب المنفي لماضٍ تام مثبت، والنتيجة المبنية للمجهول (was leaked) إلى (wouldn't have been leaked).",
+            rationale: "الحفاظ على صيغة المبني للمجهول في جواب الشرط (wouldn't have been leaked) ضروري لصحة المعنى والقواعد."
+          },
+          {
+            id: 22, topic: "conditionals", kind: "Rewrite",
+            topicLabel: "Rewrite • Third Conditional (Had Inversion)",
+            question: "Choose the correct rewrite starting with (Had):\n\"If the rescue helicopter had arrived ten minutes later, the climbers wouldn't have survived.\"",
+            options: [
+              "Had the rescue helicopter arrived ten minutes later, the climbers wouldn't have survived.",
+              "Had arrived the rescue helicopter ten minutes later, the climbers wouldn't have survived.",
+              "Had the rescue helicopter arrive ten minutes later, the climbers wouldn't have survived.",
+              "Hadn't the rescue helicopter arrived ten minutes later, the climbers would have survived."
+            ],
+            answer: "Had the rescue helicopter arrived ten minutes later, the climbers wouldn't have survived.",
+            hint: "التركيب المقلوب الصحيح: Had + الفاعل الكامل + التصريف الثالث (arrived).",
+            rationale: "تُحذف If وتُقدم Had على الفاعل (Had the rescue helicopter arrived) دون تغيير في جواب الشرط."
+          },
+          {
+            id: 23, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Had Inversion Negative) • صيغة Had المنفية",
+            question: "_______ the coastal barrier been reinforced, the storm surge would have flooded the port.",
+            options: ["Had not", "Hadn't", "Were not", "Should not"],
+            answer: "Had not",
+            hint: "في التقديم الرسمي المنفي مع الفاعل الاسمي نستخدم (Had not + الفاعل + P.P.) أو (Had + الفاعل + not + P.P.).",
+            rationale: "في الأسلوب المتقدم لـ Hello Plus 3، يُمنع استخدام الصيغة المختصرة (Hadn't) قبل الفاعل في التقديم، وتُستخدم (Had not)."
+          },
+          {
+            id: 24, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (But for) • بدائل IF في الحالة الثالثة",
+            question: "_______ the rapid deployment of solar microgrids, the remote village would have remained without electricity.",
+            options: ["If", "Unless", "But for", "Provided that"],
+            answer: "But for",
+            hint: "تلا الفراغ عبارة اسمية طويلة (the rapid deployment...) وليس فعلاً.",
+            rationale: "نستخدم (But for + Noun Phrase) بمعنى (لولا) في الحالة الثالثة."
+          },
+          {
+            id: 25, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Could/Might) • الحالة الثالثة",
+            question: "If ancient navigators had possessed GPS technology, they _______ uncharted oceans far more safely.",
+            options: ["could cross", "could have crossed", "will cross", "crossed"],
+            answer: "could have crossed",
+            hint: "التعبير عن القدرة الافتراضية في الماضي يُصاغ بـ (could have + P.P.).",
+            rationale: "في الحالة الثالثة نستخدم (could have crossed) للتعبير عن قدرة كانت ستتحقق لو تحقق الشرط الماضي."
+          },
+          {
+            id: 26, topic: "conditionals", kind: "Rewrite",
+            topicLabel: "Rewrite • Third Conditional (Unless)",
+            question: "Choose the correct rewrite using (Unless):\n\"If the surgeons hadn't acted with extraordinary precision, the operation would have failed.\"",
+            options: [
+              "Unless the surgeons had acted with extraordinary precision, the operation would have failed.",
+              "Unless the surgeons hadn't acted with extraordinary precision, the operation would have failed.",
+              "Unless the surgeons acted with extraordinary precision, the operation would fail.",
+              "Unless the surgeons had acted with extraordinary precision, the operation wouldn't have failed."
+            ],
+            answer: "Unless the surgeons had acted with extraordinary precision, the operation would have failed.",
+            hint: "نستبدل (If ... hadn't) بكلمة (Unless) ونثبت الفعل بعدها في الماضي التام (had acted).",
+            rationale: "كلمة Unless تغني عن النفي في جملة الشرط، لذا يأتي بعدها (had acted) ويبقى جواب الشرط كما هو."
+          },
+          {
+            id: 27, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Third Conditional (Question) • السؤال في الحالة الثالثة",
+            question: "Which university _______ if you had been awarded a full merit scholarship last year?",
+            options: ["would you choose", "would you have chosen", "will you choose", "did you choose"],
+            answer: "would you have chosen",
+            hint: "فعل الشرط ماضٍ تام (had been awarded)، فنحتاج لصيغة السؤال في الحالة الثالثة.",
+            rationale: "السؤال في الحالة الثالثة يتكون من (would + الفاعل + have + P.P. = would you have chosen)."
+          },
+          {
+            id: 28, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Mixed Conditional (Past Condition -> Present Result) • الشرط المختلط",
+            question: "If I _______ fluent Mandarin at school, I would be working as a diplomat in Beijing right now.",
+            options: ["learned", "had learned", "would learn", "have learned"],
+            answer: "had learned",
+            hint: "الشرط في الماضي (at school) بينما النتيجة في الحاضر (right now).",
+            rationale: "في الشرط المختلط (Mixed Conditional): شرط ماضٍ غير متحقق (had learned) نتج عنه وضع مختلف في الحاضر (would be working)."
+          },
+          {
+            id: 29, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Zero Conditional • الحالة الصفرية",
+            question: "If an object _______ faster than the speed of sound, it creates a sonic boom.",
+            options: ["travels", "travelled", "will travel", "had travelled"],
+            answer: "travels",
+            hint: "ظاهرة اختراق حاجز الصوت قانون فيزيائي ثابت.",
+            rationale: "الحالة الصفرية (Zero Conditional) تستخدم المضارع البسيط (travels / creates) للحقائق العلمية."
+          },
+          {
+            id: 30, topic: "conditionals", kind: "MCQ",
+            topicLabel: "First Conditional (Provided that) • بدائل IF في الحالة الأولى",
+            question: "We will achieve our sustainability targets _______ every sector reduces its carbon footprint.",
+            options: ["provided that", "but for", "unless", "had"],
+            answer: "provided that",
+            hint: "نحتاج رابطاً شرطياً بمعنى (بشرط أن) في الحالة الأولى.",
+            rationale: "تُستخدم (provided that / as long as) بمعنى (بشرط أن) كبديل لـ If في الحالة الأولى."
+          },
+          {
+            id: 31, topic: "conditionals", kind: "MCQ",
+            topicLabel: "Second Conditional (Were to) • صيغة Were to",
+            question: "If an asteroid _______ toward Earth, international space agencies would deflect it.",
+            options: ["were to head", "had headed", "will head", "has headed"],
+            answer: "were to head",
+            hint: "جواب الشرط (would deflect) يشير للحالة الثانية، ونستخدم (were to + inf.) للاحتمال المستبعد.",
+            rationale: "تُستخدم (If + الفاعل + were to + المصدر) في الحالة الثانية للتعبير عن فرضية مستبعدة في المستقبل."
+          },
+          {
+            id: 32, topic: "conditionals", kind: "Rewrite",
+            topicLabel: "Rewrite • Third Conditional (Regret)",
+            question: "Choose the correct rewrite using (If):\n\"I deeply regret not attending Professor Zewail's lecture when I had the chance.\"",
+            options: [
+              "If I had attended Professor Zewail's lecture, I wouldn't have regretted it.",
+              "If I attended Professor Zewail's lecture, I wouldn't regret it.",
+              "If I hadn't attended Professor Zewail's lecture, I would have regretted it.",
+              "If I have attended Professor Zewail's lecture, I won't regret it."
+            ],
+            answer: "If I had attended Professor Zewail's lecture, I wouldn't have regretted it.",
+            hint: "الندم على عدم فعل شيء في الماضي يُعبر عنه بالحالة الثالثة لـ IF.",
+            rationale: "التحويل الصحيح من (regret not attending) إلى الحالة الثالثة هو (If I had attended ..., I wouldn't have regretted it)."
+          },
+
+          // --- 3. DIRECT & INDIRECT SPEECH (10 Questions) ---
+          {
+            id: 33, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Statement • الجملة الخبرية",
+            question: "Direct: \"We have been developing this desalination membrane for three years,\" the chemist said.\nIndirect: The chemist said that they _______ that desalination membrane for three years.",
+            options: ["have been developing", "had been developing", "were developing", "developed"],
+            answer: "had been developing",
+            hint: "المضارع التام المستمر يتحول في غير المباشر إلى ماضٍ تام مستمر.",
+            rationale: "عند وجود فعل قول ماضٍ (said)، يتحول المضارع التام المستمر إلى الماضي التام المستمر (had been developing)."
+          },
+          {
+            id: 34, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Wh-Question • السؤال بأداة استفهام",
+            question: "Direct: \"What caused the sudden drop in pressure?\" the chief engineer asked.\nIndirect: The chief engineer asked what _______ the sudden drop in pressure.",
+            options: ["did cause", "had caused", "has caused", "was causing"],
+            answer: "had caused",
+            hint: "أداة الاستفهام What هنا تسأل عن الفاعل، ويتحول الماضي البسيط (caused) إلى ماضٍ تام.",
+            rationale: "يتحول الماضي البسيط في السؤال المباشر إلى الماضي التام (had caused) في الكلام المنقول."
+          },
+          {
+            id: 35, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Yes/No Question • السؤال بـ هل",
+            question: "Direct: \"Will the new observatory be open to university students?\" Maya asked.\nIndirect: Maya inquired _______ the new observatory would be open to university students.",
+            options: ["that", "whether", "which", "to"],
+            answer: "whether",
+            hint: "السؤال يبدأ بفعل مساعد (Will)، فنستخدم whether أو if.",
+            rationale: "بعد الفعل (inquired) في أسئلة Yes/No نربط بكلمة (whether) أو (if)."
+          },
+          {
+            id: 36, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Reporting Verbs • أفعال القول المتقدمة",
+            question: "Direct: \"I will definitely help you proofread your thesis,\" Sara said to me.\nIndirect: Sara _______ to help me proofread my thesis.",
+            options: ["denied", "offered", "refused", "warned"],
+            answer: "offered",
+            hint: "الجملة تعبر عن عرض المساعدة (I will help)، والفعل المناسب يتبعه (to + المصدر).",
+            rationale: "الفعل (offered + to + المصدر) هو الأنسب لنقل عرض المساعدة باختصار ودقة."
+          },
+          {
+            id: 37, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Reporting Verbs (Gerund) • أفعال يتبعها V-ing",
+            question: "Direct: \"I didn't leak the confidential blueprints,\" the technician said.\nIndirect: The technician denied _______ the confidential blueprints.",
+            options: ["to leak", "leaking", "leaked", "had leaked"],
+            answer: "leaking",
+            hint: "الفعل denied (أنكر) يتبعه دائماً اسم الفعل (V-ing).",
+            rationale: "يتبع الفعل (deny) صيغة (V-ing = leaking) في الكلام غير المباشر."
+          },
+          {
+            id: 38, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Suggestion • الاقتراح غير المباشر",
+            question: "Direct: \"Let's establish a coding club for junior students,\" Karim said.\nIndirect: Karim suggested _______ a coding club for junior students.",
+            options: ["to establish", "establishing", "established", "establish"],
+            answer: "establishing",
+            hint: "الفعل suggested يتبعه (V-ing) مباشرة إذا لم يُذكر فاعل بعده.",
+            rationale: "نستخدم (suggested + V-ing = establishing) لنقل الاقتراح الذي يبدأ بـ Let's."
+          },
+          {
+            id: 39, topic: "speech", kind: "Rewrite",
+            topicLabel: "Rewrite • Indirect Speech (accused)",
+            question: "Choose the correct rewrite using (accused):\n\"You plagiarised this paragraph from an online article,\" the editor said to the writer.",
+            options: [
+              "The editor accused the writer of plagiarising that paragraph from an online article.",
+              "The editor accused the writer to plagiarise that paragraph from an online article.",
+              "The editor accused the writer for plagiarising that paragraph from an online article.",
+              "The editor accused that the writer plagiarised this paragraph from an online article."
+            ],
+            answer: "The editor accused the writer of plagiarising that paragraph from an online article.",
+            hint: "تركيب الفعل accused هو: (accused + المفعول + of + V-ing).",
+            rationale: "الصيغة الصحيحة: (accused + شخص + of + V-ing) مع تحويل this إلى that."
+          },
+          {
+            id: 40, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Conditional • الجملة الشرطية في غير المباشر",
+            question: "Direct: \"If I had more time, I would join the debate team,\" Hany said.\nIndirect: Hany said that if he _______ more time, he would join the debate team.",
+            options: ["has", "had", "would have", "will have"],
+            answer: "had",
+            hint: "الحالة الثانية والثالثة لـ IF لا يتغير زمنهما عند التحويل لغير المباشر.",
+            rationale: "تبقى الحالة الثانية لـ IF كما هي في الكلام المنقول (if he had ... he would join)."
+          },
+          {
+            id: 41, topic: "speech", kind: "MCQ",
+            topicLabel: "Indirect Imperative • الأمر والطلب المهذب",
+            question: "Direct: \"Could you please calibrate the sensors before noon?\" the professor said to the assistant.\nIndirect: The professor asked the assistant _______ the sensors before noon.",
+            options: ["calibrate", "to calibrate", "calibrating", "calibrated"],
+            answer: "to calibrate",
+            hint: "الطلب المهذب الذي يبدأ بـ Could you please يُعامل معاملة الأمر المثبت ويُربط بـ to + المصدر.",
+            rationale: "يُحول الطلب المهذب إلى (asked + المفعول + to + المصدر = to calibrate)."
+          },
+          {
+            id: 42, topic: "speech", kind: "Rewrite",
+            topicLabel: "Rewrite • Indirect Question",
+            question: "Choose the correct rewrite using (wondered):\n\"How long has this archaeological excavation been underway?\" the journalist asked.",
+            options: [
+              "The journalist wondered how long that archaeological excavation had been underway.",
+              "The journalist wondered how long had that archaeological excavation been underway.",
+              "The journalist wondered how long that archaeological excavation has been underway.",
+              "The journalist wondered if that archaeological excavation had been underway."
+            ],
+            answer: "The journalist wondered how long that archaeological excavation had been underway.",
+            hint: "نحول المضارع التام (has been) إلى ماضٍ تام (had been) بترتيب الجملة الخبرية.",
+            rationale: "الترتيب الصحيح: (wondered how long + الفاعل + had been underway)."
+          },
+
+          // --- 4. PARTS OF SPEECH (8 Questions) ---
+          {
+            id: 43, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech (Context Shift) • تغير القسم حسب السياق",
+            question: "In the sentence \"The committee will table the proposal until next week,\" what part of speech is \"table\"?",
+            options: ["Noun", "Verb", "Adjective", "Adverb"],
+            answer: "Verb",
+            hint: "كلمة table جاءت بعد الفعل الناقص will بمعنى (يؤجل/يطرح للنقاش).",
+            rationale: "كلمة table في اللغة الإنجليزية الرسمية تأتي فعلاً (Verb) بمعنى يؤجل أو يطرح مسألة."
+          },
+          {
+            id: 44, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Notwithstanding the heavy rain, the outdoor concert proceeded,\" what part of speech is \"Notwithstanding\"?",
+            options: ["Preposition", "Verb", "Adjective", "Pronoun"],
+            answer: "Preposition",
+            hint: "كلمة Notwithstanding بمعنى (على الرغم من) ويليها عبارة اسمية (the heavy rain).",
+            rationale: "كلمة Notwithstanding تعمل هنا كحرف جر (Preposition) بمعنى Despite."
+          },
+          {
+            id: 45, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"The findings were published in a peer-reviewed journal,\" what part of speech is \"peer-reviewed\"?",
+            options: ["Compound Adjective", "Adverb", "Noun", "Conjunction"],
+            answer: "Compound Adjective",
+            hint: "كلمة peer-reviewed (مُحكَّم علمياً) تصف الاسم (journal).",
+            rationale: "كلمة peer-reviewed صفة مركبة (Compound Adjective) تصف الاسم الذي يليها."
+          },
+          {
+            id: 46, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech (Context Shift) • تغير القسم حسب السياق",
+            question: "In the sentence \"She ran fast enough to break the national record,\" what part of speech is \"fast\"?",
+            options: ["Adjective", "Adverb", "Noun", "Verb"],
+            answer: "Adverb",
+            hint: "كلمة fast تصف طريقة الجري (ran) وليس اسماً.",
+            rationale: "كلمة fast هنا حال/ظرف (Adverb) لأنها تصف الفعل (ran)."
+          },
+          {
+            id: 47, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Perseverance is the cornerstone of every scientific breakthrough,\" what part of speech is \"Perseverance\"?",
+            options: ["Abstract Noun", "Adjective", "Adverb", "Verb"],
+            answer: "Abstract Noun",
+            hint: "كلمة Perseverance (المثابرة) اسم معنوي يقع مبتدأ/فاعلاً للجملة.",
+            rationale: "كلمة Perseverance اسم معنوي (Abstract Noun)."
+          },
+          {
+            id: 48, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"We must act now, whereas others prefer to wait,\" what part of speech is \"whereas\"?",
+            options: ["Subordinating Conjunction", "Preposition", "Pronoun", "Interjection"],
+            answer: "Subordinating Conjunction",
+            hint: "كلمة whereas (بينما) تربط جملتين متقابلتين.",
+            rationale: "كلمة whereas أداة ربط (Conjunction) للمقارنة والتناقض بين جملتين."
+          },
+          {
+            id: 49, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Whom did the panel select for the scholarship?\" what part of speech is \"Whom\"?",
+            options: ["Interrogative Pronoun", "Adverb", "Conjunction", "Preposition"],
+            answer: "Interrogative Pronoun",
+            hint: "كلمة Whom أداة استفهام تحل محل المفعول به العاقل.",
+            rationale: "كلمة Whom ضمير استفهام (Interrogative Pronoun) يُستخدم للسؤال عن المفعول به العاقل."
+          },
+          {
+            id: 50, topic: "pos", kind: "MCQ",
+            topicLabel: "Parts of Speech • أقسام الكلام",
+            question: "In the sentence \"Eureka! I have finally balanced the chemical equation,\" what part of speech is \"Eureka!\"?",
+            options: ["Interjection", "Noun", "Adjective", "Adverb"],
+            answer: "Interjection",
+            hint: "كلمة Eureka! (وجدتها!) صيغة تعجب شهيرة عند اكتشاف حل.",
+            rationale: "كلمة Eureka! صيغة تعجب (Interjection) للتعبير عن فرحة الاكتشاف."
+          }
+        ]
+      }
+    };
+
+    // =========================================================================
+    // APPLICATION STATE & CONTROLLER
+    // =========================================================================
+    const state = {
+      activeGrade: "prep1",
+      studentName: "",
+      answers: {
+        prep1: {},
+        prep2: {},
+        prep3: {}
+      },
+      filter: "all"
+    };
+
+    const LETTERS = ["A", "B", "C", "D"];
+
+    // DOM References
+    const gradeTabs = document.querySelectorAll(".grade-tab");
+    const filterPills = document.querySelectorAll(".pill");
+    const questionsContainer = document.getElementById("questions-container");
+    const liveScoreEl = document.getElementById("live-score");
+    const liveAnsweredEl = document.getElementById("live-answered");
+    const progressFillEl = document.getElementById("progress-fill");
+    const progressPctEl = document.getElementById("progress-pct");
+    const currentModelLabelEl = document.getElementById("current-model-label");
+    const bannerTitleEl = document.getElementById("banner-title");
+    const bannerDescEl = document.getElementById("banner-desc");
+    const pillMistakesEl = document.getElementById("pill-mistakes");
+    const mistakeCounterEl = document.getElementById("mistake-counter");
+    const studentNameInput = document.getElementById("student-name");
+    const examWorkspace = document.getElementById("exam-workspace");
+    const certificateView = document.getElementById("certificate-view");
+
+    // Grade Tab Switching
+    gradeTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const grade = tab.getAttribute("data-grade");
+        if (grade === state.activeGrade && !certificateView.classList.contains("active")) return;
+        state.activeGrade = grade;
+        state.filter = "all";
+
+        gradeTabs.forEach((t) => {
+          t.classList.toggle("active", t.getAttribute("data-grade") === grade);
+        });
+
+        updateFilterPillUI();
+        certificateView.classList.remove("active");
+        examWorkspace.style.display = "block";
+        renderModel();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    // Section Filter Switching
+    filterPills.forEach((pill) => {
+      pill.addEventListener("click", () => {
+        state.filter = pill.getAttribute("data-filter");
+        updateFilterPillUI();
+        renderQuestions();
+      });
+    });
+
+    function updateFilterPillUI() {
+      filterPills.forEach((p) => {
+        p.classList.toggle("active", p.getAttribute("data-filter") === state.filter);
+      });
+    }
+
+    // Student Name Sync
+    studentNameInput.addEventListener("input", (e) => {
+      state.studentName = e.target.value.trim();
+    });
+
+    // Render Full Model Header + Questions + Stats
+    function renderModel() {
+      const model = EXAM_MODELS[state.activeGrade];
+      currentModelLabelEl.textContent = "النموذج الحالي: " + model.shortLabel;
+      bannerTitleEl.textContent = model.title;
+      bannerDescEl.textContent = model.desc;
+
+      updateStats();
+      renderQuestions();
+    }
+
+    // Render Questions for Active Grade & Filter
+    function renderQuestions() {
+      const model = EXAM_MODELS[state.activeGrade];
+      const userAnswers = state.answers[state.activeGrade];
+      questionsContainer.innerHTML = "";
+
+      const filteredQuestions = model.questions.filter((q) => {
+        if (state.filter === "all") return true;
+        if (state.filter === "mistakes") {
+          return userAnswers[q.id] !== undefined && userAnswers[q.id] !== q.answer;
+        }
+        return q.topic === state.filter;
+      });
+
+      if (filteredQuestions.length === 0) {
+        questionsContainer.innerHTML = `
+          <div class="card" style="padding:2rem; text-align:center;">
+            <div style="font-size:2rem; margin-bottom:0.4rem;">🎉</div>
+            <strong style="color:#0f172a;">لا توجد أخطاء لعرضها في هذا القسم!</strong>
+          </div>
+        `;
+        return;
+      }
+
+      filteredQuestions.forEach((q) => {
+        const chosen = userAnswers[q.id];
+        const isAnswered = chosen !== undefined;
+        const isCorrect = isAnswered && chosen === q.answer;
+
+        const card = document.createElement("article");
+        card.className = "q-card" + (isAnswered ? (isCorrect ? " answered-correct" : " answered-wrong") : "");
+
+        // Top Meta Bar
+        const header = document.createElement("div");
+        header.className = "q-header";
+        header.innerHTML = `
+          <div class="q-meta-left">
+            <span class="q-num">${q.id}</span>
+            <span class="q-type-tag ${q.kind === "Rewrite" ? "rewrite" : ""}">
+              ${q.kind === "Rewrite" ? "✍️ Rewrite / Transformation" : "☑️ Choose"}
+            </span>
+            <span class="q-topic-tag">${q.topicLabel}</span>
+          </div>
+          <button type="button" class="hint-btn no-print">💡 تلميح / Hint</button>
+        `;
+
+        // Hint Box
+        const hintBox = document.createElement("div");
+        hintBox.className = "hint-box";
+        hintBox.innerHTML = `💡 <strong>تلميح:</strong> ${q.hint}`;
+
+        header.querySelector(".hint-btn").addEventListener("click", () => {
+          hintBox.classList.toggle("visible");
+        });
+
+        // Question Stem (LTR)
+        const stem = document.createElement("div");
+        stem.className = "q-stem ltr";
+        stem.textContent = q.question;
+
+        // Options Grid (LTR)
+        const grid = document.createElement("div");
+        grid.className = "options-grid ltr";
+
+        q.options.forEach((opt, idx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "opt-btn";
+          btn.disabled = isAnswered;
+
+          let icon = "";
+          if (isAnswered) {
+            if (opt === q.answer) {
+              btn.classList.add("correct");
+              icon = "✅";
+            } else if (opt === chosen) {
+              btn.classList.add("wrong");
+              icon = "❌";
+            } else {
+              btn.classList.add("dimmed");
+            }
+          }
+
+          btn.innerHTML = `
+            <span class="opt-left">
+              <span class="opt-letter">${LETTERS[idx]}</span>
+              <span>${opt}</span>
+            </span>
+            <span>${icon}</span>
+          `;
+
+          btn.addEventListener("click", () => {
+            if (state.answers[state.activeGrade][q.id] !== undefined) return;
+            state.answers[state.activeGrade][q.id] = opt;
+            updateStats();
+            renderQuestions();
+          });
+
+          grid.appendChild(btn);
+        });
+
+        card.appendChild(header);
+        card.appendChild(hintBox);
+        card.appendChild(stem);
+        card.appendChild(grid);
+
+        // Immediate Explanation when answered
+        if (isAnswered) {
+          const exp = document.createElement("div");
+          exp.className = "rationale-box " + (isCorrect ? "is-right" : "is-wrong");
+          exp.innerHTML = `
+            <span class="rationale-title">
+              ${
+                isCorrect
+                  ? "🎉 إجابة صحيحة وممتازة!"
+                  : `⚠️ إجابة غير صحيحة — الإجابة الصحيحة هي: <span class="ltr" style="display:inline-block; background:#d1fae5; color:#064e3b; padding:1px 8px; border-radius:6px;">${q.answer}</span>`
+              }
+            </span>
+            <div class="rationale-rule"><strong>القاعدة والتفسير:</strong> ${q.rationale}</div>
+          `;
+          card.appendChild(exp);
+        }
+
+        questionsContainer.appendChild(card);
+      });
+    }
+
+    // Update Live Score & Progress
+    function updateStats() {
+      const model = EXAM_MODELS[state.activeGrade];
+      const userAnswers = state.answers[state.activeGrade];
+      const answeredIds = Object.keys(userAnswers);
+      let score = 0;
+      let wrong = 0;
+
+      answeredIds.forEach((idStr) => {
+        const q = model.questions.find((item) => item.id === Number(idStr));
+        if (q) {
+          if (userAnswers[idStr] === q.answer) score++;
+          else wrong++;
+        }
+      });
+
+      const total = model.questions.length;
+      const pct = Math.round((answeredIds.length / total) * 100);
+
+      liveScoreEl.textContent = score;
+      liveAnsweredEl.textContent = answeredIds.length;
+      progressFillEl.style.width = pct + "%";
+      progressPctEl.textContent = pct + "%";
+
+      if (wrong > 0) {
+        pillMistakesEl.style.display = "inline-block";
+        mistakeCounterEl.textContent = wrong;
+      } else {
+        pillMistakesEl.style.display = "none";
+      }
+    }
+
+    // Reset Current Model
+    function resetCurrentModel() {
+      state.answers[state.activeGrade] = {};
+      state.filter = "all";
+      updateFilterPillUI();
+      certificateView.classList.remove("active");
+      examWorkspace.style.display = "block";
+      renderModel();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.getElementById("btn-reset-top").addEventListener("click", resetCurrentModel);
+    document.getElementById("btn-reset-bottom").addEventListener("click", resetCurrentModel);
+
+    // Show Certificate & Detailed Breakdown
+    function showCertificate() {
+      const model = EXAM_MODELS[state.activeGrade];
+      const userAnswers = state.answers[state.activeGrade];
+
+      let totalScore = 0;
+      let wrongCount = 0;
+      const sections = {
+        tenses: { name: "الأزمنة الـ 12 (All 12 Tenses)", total: 0, correct: 0 },
+        conditionals: { name: "قاعدة IF والحالة الثالثة (Conditionals & 3rd IF)", total: 0, correct: 0 },
+        speech: { name: "الكلام المباشر وغير المباشر (Direct & Indirect)", total: 0, correct: 0 },
+        pos: { name: "أقسام الكلام (Parts of Speech)", total: 0, correct: 0 }
+      };
+
+      model.questions.forEach((q) => {
+        sections[q.topic].total++;
+        const ans = userAnswers[q.id];
+        if (ans === q.answer) {
+          totalScore++;
+          sections[q.topic].correct++;
+        } else if (ans !== undefined) {
+          wrongCount++;
+        }
+      });
+
+      const pct = Math.round((totalScore / model.questions.length) * 100);
+      const displayName = state.studentName || "طالب متميز — المدارس الرسمية المتميزة لغات";
+
+      document.getElementById("cert-name").textContent = displayName;
+      document.getElementById("cert-grade-info").textContent = model.shortLabel + " • المدارس الرسمية المتميزة لغات";
+      document.getElementById("cert-score").textContent = totalScore;
+      document.getElementById("cert-pct").textContent = pct + "%";
+      document.getElementById("cert-wrong").textContent = wrongCount;
+
+      let rating = "التقدير العام: يحتاج إلى مراجعة القواعد 💪";
+      if (pct >= 90) rating = "التقدير العام: ممتاز مع مرتبة الشرف 🌟";
+      else if (pct >= 80) rating = "التقدير العام: جيد جداً متفوق 👏";
+      else if (pct >= 65) rating = "التقدير العام: جيد 👍";
+      else if (pct >= 50) rating = "التقدير العام: مقبول 📘";
+      document.getElementById("cert-rating").textContent = rating;
+
+      const breakdownEl = document.getElementById("cert-breakdown");
+      breakdownEl.innerHTML = Object.values(sections)
+        .map((s) => {
+          const sPct = Math.round((s.correct / s.total) * 100);
+          return `
+            <div class="breakdown-row">
+              <span>${s.name}</span>
+              <span style="color:#1e3a8a;">${s.correct} / ${s.total} (${sPct}%)</span>
+            </div>
+          `;
+        })
+        .join("");
+
+      const certMistakesBtn = document.getElementById("btn-cert-mistakes");
+      certMistakesBtn.style.display = wrongCount > 0 ? "inline-flex" : "none";
+
+      examWorkspace.style.display = "none";
+      certificateView.classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.getElementById("btn-finish-top").addEventListener("click", showCertificate);
+    document.getElementById("btn-finish-bottom").addEventListener("click", showCertificate);
+
+    document.getElementById("btn-cert-back").addEventListener("click", () => {
+      certificateView.classList.remove("active");
+      examWorkspace.style.display = "block";
+      state.filter = "all";
+      updateFilterPillUI();
+      renderQuestions();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("btn-cert-mistakes").addEventListener("click", () => {
+      certificateView.classList.remove("active");
+      examWorkspace.style.display = "block";
+      state.filter = "mistakes";
+      updateFilterPillUI();
+      renderQuestions();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Initial Boot
+    renderModel();
+  </script>
+</body>
+</html>
